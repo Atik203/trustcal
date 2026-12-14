@@ -22,7 +22,7 @@ replaces the 180 when effort or defects fail. The 600 and 800 rungs are not buil
 | [02_ADJUDICATOR.md](02_ADJUDICATOR.md) | Rakib + Limu — disagreements and defect review | Wed 16 Dec 2026 |
 | [04_AGENT_PILOT.md](04_AGENT_PILOT.md) | Atik — sheets, validator, score, last | Fri 18 Dec 2026 |
 
-Legend: 🟢 = complete. So far only Salman (rater 2) is 🟢 — both his sheets are in (14 Dec 2026).
+Legend: 🟢 complete · ⏳ pending. So far only Salman (rater 2) is 🟢 — both his sheets are in (14 Dec 2026).
 
 Four weeks total, 25 Nov – 22 Dec 2026, no fifth week. The week-by-week table is in
 [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md) §7.

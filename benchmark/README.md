@@ -29,13 +29,13 @@ as not finished, with the rows that remain.
 
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
-| Prottoy, rater 1 | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
+| Prottoy, rater 1 ⏳ | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
-| Yousuf, verifier | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
-| Rakib + Limu, adjudicators | settle rows the raters disagree on, run defect review | 216 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
-| Atik, benchmark owner | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
+| Yousuf, verifier ⏳ | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
+| Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
+| Atik, benchmark owner ⏳ | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
 
-Legend: 🟢 = complete. Everyone else in the table is still pending.
+Legend: 🟢 complete · ⏳ pending.
 
 First annotation of your life? Read [`MEMBER_GUIDE.md`](MEMBER_GUIDE.md) first. It shows a real sheet
 row, one worked label, and the five mistakes that waste the most time. If you want the whole map on one
