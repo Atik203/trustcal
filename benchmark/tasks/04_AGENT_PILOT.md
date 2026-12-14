@@ -35,7 +35,7 @@ Agents may draft. They never produce a label, a gold verdict, or an adjudication
 3. **Check structure:** `python benchmark/validate_items.py check --items <batch> --expect <N> --strict`,
    with 24 for calibration, 180 for the freeze, 300 for the full target. Fix schema errors only — never
    claim text, evidence, a verdict, or a licence.
-4. **Take in the human files.** Members send filled sheets directly; you copy them to the plain names
+4. **Take in the human files.** Salman (rater 2) is in: `private/calibration/sheets/rater2_sci_SA.csv` and `private/verifier/sheets/rater2_ver_SA.csv` (the verifier copy is Atik's mechanically cleaned version; his labels, confidences and notes are unchanged). No effort file was collected from him - ask for one total per sheet if `H_attempt` needs his hours, and record it as a total, not invented per-item rows. Members send filled sheets directly; you copy them to the plain names
    (`rater1.csv`, `rater2.csv`, `adjudication.csv`, `effort.csv`) in the sheet folder. A filled sheet never
    enters a commit. On the verifier sheets the rows carry neutral IDs (`vf-001` … `vf-180`); before you
    score that audit, translate them back with `benchmark_pair_map.csv` in the private verifier folder,

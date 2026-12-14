@@ -40,6 +40,10 @@ belong to the rater round and were exported empty on purpose.
 
 ## Steps
 
+> **rater 2 is already in.** Copy Salman's labels from `private/calibration/sheets/rater2_sci_SA.csv`
+> (SciClaimBench) and `private/verifier/sheets/rater2_ver_SA.csv` (verifier). You still wait for
+> rater 1 before adjudicating any row.
+
 1. **Wait for both rater sheets.** Start only when both are in Atik's hands, and work from the copies Atik
    gives you. Do not ask the raters about individual rows.
 2. **Copy the two labels** into the columns above. Where they match, write `yes` in `agreement` and copy

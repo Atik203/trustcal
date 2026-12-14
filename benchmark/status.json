@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-11-21",
+  "snapshot": "2026-12-14",
   "gate": "SciClaimBench 24-item calibration",
   "target_items": 24,
   "strata": {
@@ -11,10 +11,10 @@
   "items_unfilled": 0,
   "claims_authored": 216,
   "evidence_passages": 234,
-  "human_label_rows": 0,
+  "human_label_rows": 396,
   "real_items": 24,
   "placeholders": 0,
-  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated and mechanically hardened 21 Nov 2026 (validator PASS on all artifacts, sheets cover 216/216 claims 1:1, no gated text, stratum files resynced byte-identical to the canonical batch). No human verification, labels, adjudication, or defect review yet.",
+  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026: 216 SciClaimBench verdicts and 180 verifier labels, filed in benchmark/private as rater2_sci_SA.csv and rater2_ver_SA.csv (verifier file mechanically cleaned by Atik; labels unchanged). No effort file collected from Salman (owner decision 14 Dec 2026; ask for one total per sheet if H_attempt needs his hours). Rater 1 labelling, adjudication and defect review still pending.",
   "target_kappa": 0.75,
   "max_defect_rate": 0.15,
   "max_unresolved_rate": 0.05,
@@ -22,9 +22,9 @@
   "blocked": true,
   "blocked_on": [
     "author/editor must verify every claim, evidence link, locator, and candidate verdict",
-    "two annotators have not labelled the 216 claims in the blind sheets",
+    "rater 1 (Prottoy) has not yet labelled the 216 claims and 180 verifier pairs",
     "no adjudicator has filled adjudication.csv",
-    "defect review and effort logging are not done"
+    "defect review is not done; effort totals not yet collected"
   ],
   "files": {
     "protocol": "benchmark/README.md",
@@ -32,10 +32,12 @@
     "template": "benchmark/item.template.json",
     "seed_batch": "benchmark/items.seed.jsonl",
     "validator": "benchmark/validate_items.py",
-    "sheet_templates": "benchmark/annotation/",
+    "sheet_templates": "benchmark/annotation/effort.template.csv",
     "draft_batch": "benchmark/private/calibration_items.jsonl",
     "blind_sheets": "benchmark/private/calibration/sheets/",
-    "annotator_guide": "benchmark/MEMBER_GUIDE.md"
+    "annotator_guide": "benchmark/MEMBER_GUIDE.md",
+    "submitted_rater2_sci": "benchmark/private/calibration/sheets/rater2_sci_SA.csv",
+    "submitted_rater2_ver": "benchmark/private/verifier/sheets/rater2_ver_SA.csv"
   },
   "next_command": "python benchmark/validate_items.py score --rater1 benchmark/private/calibration/sheets/rater1.csv --rater2 benchmark/private/calibration/sheets/rater2.csv --adjudication benchmark/private/calibration/sheets/adjudication.csv --effort benchmark/private/calibration/sheets/effort.csv --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05"
 }
