@@ -40,8 +40,9 @@ belong to the rater round and were exported empty on purpose.
 
 ## Steps
 
-> **rater 2 is already in.** Copy Salman's labels from `private/calibration/sheets/rater2_sci_SA.csv`
-> (SciClaimBench) and `private/verifier/sheets/rater2_ver_SA.csv` (verifier). You still wait for
+> **🟢 rater 2 is already in.** Copy Salman's labels from
+> [`rater2_sci_SA.csv`](../private/calibration/sheets/rater2_sci_SA.csv) (SciClaimBench) and
+> [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (verifier). You still wait for
 > rater 1 before adjudicating any row.
 
 1. **Wait for both rater sheets.** Start only when both are in Atik's hands, and work from the copies Atik

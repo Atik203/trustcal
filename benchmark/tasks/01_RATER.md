@@ -2,7 +2,7 @@
 
 ## What you are doing
 
-> **Status: Salman (rater 2) is complete.** Both sheets were received 14 Dec 2026 and are filed in
+> **Status: 🟢 Salman (rater 2) is complete.** Both sheets were received 14 Dec 2026 and are filed in
 > this folder (`private/calibration/sheets/rater2_sci_SA.csv`, `private/verifier/sheets/rater2_ver_SA.csv`).
 > Do not open them - rater 1 still submits blind. No effort file was collected from Salman; if his
 > hours are needed, ask for one total per sheet. Prottoy still submits his own two sheets the same way.
