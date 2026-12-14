@@ -63,9 +63,9 @@ claim, never one question.
   junk preamble rows and blank columns removed, claim/passage text restored from the blank sheet;
   Salman's labels, confidences and notes are unchanged)
 
-Adjudicators and Atik use those two files for the next step. No effort file was collected from
-Salman: if his hours are needed for `H_attempt`, Atik asks for one total per sheet - a per-item
-breakdown is not required from him.
+Adjudicators and Atik use those two files for the next step. Salman reported roughly
+10 hours total across both sheets (14 Dec 2026); no per-sheet split or per-item effort
+file was recorded, so his hours are noted here rather than entered item by item.
 
 ## 4. Filling a sheet, first time
 
