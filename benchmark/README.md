@@ -30,7 +30,7 @@ as not finished, with the rows that remain.
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
 | Prottoy, rater 1 | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
-| Salman, rater 2 | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
+| Salman, rater 2 | label both sheets alone - **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Complete |
 | Yousuf, verifier | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
 | Rakib + Limu, adjudicators | settle rows the raters disagree on, run defect review | 216 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
 | Atik, benchmark owner | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
@@ -55,6 +55,17 @@ Where the row counts come from: this batch has 24 items x 3 agent positions x 3 
 180 claim–passage pairs in the verifier sheet. The schema allows 3–6 claims per position, so a later
 batch can be up to twice this size; always read the count off your own sheet. One row is always one
 claim, never one question.
+
+**Submitted rater 2 files (received 14 Dec 2026, filed in this folder):**
+
+- SciClaimBench: `private/calibration/sheets/rater2_sci_SA.csv`
+- Verifier audit: `private/verifier/sheets/rater2_ver_SA.csv` (mechanically cleaned by Atik:
+  junk preamble rows and blank columns removed, claim/passage text restored from the blank sheet;
+  Salman's labels, confidences and notes are unchanged)
+
+Adjudicators and Atik use those two files for the next step. No effort file was collected from
+Salman: if his hours are needed for `H_attempt`, Atik asks for one total per sheet - a per-item
+breakdown is not required from him.
 
 ## 4. Filling a sheet, first time
 
