@@ -7,6 +7,10 @@ decide from the passages and write a one-line reason. Later you review every adj
 not label yourself and flag the wrong ones. You never see the gold answer, so the reference set stays
 honest.
 
+**Who does which book:** Rakib owns the SciClaimBench book (`calibration/sheets/adjudication.csv`, 216 rows);
+Limu owns the verifier book (`verifier/adjudication.csv`, 180 rows). Each of you defect-reviews the other's
+book, so no one reviews only their own adjudication.
+
 New to the task? [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md) §3 shows how one label is decided. The label
 definitions in the [verifier codebook](../private/verifier/codebook.md) apply to your rows too, but that
 codebook names the rater column `label`; on your file the same value goes in `human_label`.
@@ -45,8 +49,9 @@ belong to the rater round and were exported empty on purpose.
 > [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (verifier). You still wait for
 > rater 1 before adjudicating any row.
 
-1. **Wait for both rater sheets.** Start only when both are in Atik's hands, and work from the copies Atik
-   gives you. Do not ask the raters about individual rows.
+1. **Wait for both rater sheets.** Start only when both are in Atik's hands — Salman's are already filed
+   here; Prottoy's arrive as `rater1_sci_PR.csv` and `rater1_ver_PR.csv`. Work from the copies Atik gives
+   you. Do not ask the raters about individual rows.
 2. **Copy the two labels** into the columns above. Where they match, write `yes` in `agreement` and copy
    the agreed label into the final-label column unchanged. Agreement rows are not yours to improve.
 3. **Decide each disagreement** from the claim and its passages only, in this order: contradiction first
@@ -62,12 +67,13 @@ belong to the rater round and were exported empty on purpose.
 6. **Defect review, after adjudication and before anything is frozen.** Review **all 216** calibration
    rows — the ones you did not label as a rater — and set `defect_flag` and `defect_type` on each. The
    published defect rate is flagged rows ÷ 216, which is exactly what the scorer computes, so review
-   everything rather than a sample. Fixes made before the freeze are rework, not defects.
+   everything rather than a sample. Do the same on the 180 verifier rows and report that defect count
+   separately; the scored 0.15 gate uses the 216. Fixes made before the freeze are rework, not defects.
 7. **Send both files, your effort log and the counts** (agreements, disagreements, unresolved, defects) to
    Atik. He runs the score last; you never score your own adjudication.
 
-Time: 5–7 h adjudication plus 2–3 h verifier adjudication plus 3–4 h defect review, shared between the two
-of you. Due Wed 16 Dec 2026.
+Time: Rakib about 8–11 h (216 book plus verifier defect cross-check); Limu about 5–7 h (180 book plus
+calibration defect cross-check). Due Wed 16 Dec 2026 — but the clock starts only when Prottoy's sheets are in.
 
 ## Never
 
