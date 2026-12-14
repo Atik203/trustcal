@@ -30,10 +30,12 @@ as not finished, with the rows that remain.
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
 | Prottoy, rater 1 | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
-| Salman, rater 2 | label both sheets alone - **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Complete |
+| Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Yousuf, verifier | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
 | Rakib + Limu, adjudicators | settle rows the raters disagree on, run defect review | 216 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
 | Atik, benchmark owner | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
+
+Legend: 🟢 = complete. Everyone else in the table is still pending.
 
 First annotation of your life? Read [`MEMBER_GUIDE.md`](MEMBER_GUIDE.md) first. It shows a real sheet
 row, one worked label, and the five mistakes that waste the most time. If you want the whole map on one
@@ -58,8 +60,8 @@ claim, never one question.
 
 **Submitted rater 2 files (received 14 Dec 2026, filed in this folder):**
 
-- SciClaimBench: `private/calibration/sheets/rater2_sci_SA.csv`
-- Verifier audit: `private/verifier/sheets/rater2_ver_SA.csv` (mechanically cleaned by Atik:
+- SciClaimBench: [`private/calibration/sheets/rater2_sci_SA.csv`](private/calibration/sheets/rater2_sci_SA.csv)
+- Verifier audit: [`private/verifier/sheets/rater2_ver_SA.csv`](private/verifier/sheets/rater2_ver_SA.csv)
   junk preamble rows and blank columns removed, claim/passage text restored from the blank sheet;
   Salman's labels, confidences and notes are unchanged)
 
