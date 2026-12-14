@@ -14,7 +14,7 @@
   "human_label_rows": 396,
   "real_items": 24,
   "placeholders": 0,
-  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026: 216 SciClaimBench verdicts and 180 verifier labels, filed in benchmark/private as rater2_sci_SA.csv and rater2_ver_SA.csv (verifier file mechanically cleaned by Atik; labels unchanged). No effort file collected from Salman (owner decision 14 Dec 2026; ask for one total per sheet if H_attempt needs his hours). Rater 1 labelling, adjudication and defect review still pending.",
+  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026: 216 SciClaimBench verdicts and 180 verifier labels, filed in benchmark/private as rater2_sci_SA.csv and rater2_ver_SA.csv (verifier file mechanically cleaned by Atik; labels unchanged). Salman reported roughly 10 hours total across both sheets (owner relayed 14 Dec 2026; sci/ver split not recorded, no per-item effort file). Rater 1 labelling, adjudication and defect review still pending.",
   "target_kappa": 0.75,
   "max_defect_rate": 0.15,
   "max_unresolved_rate": 0.05,
@@ -24,7 +24,7 @@
     "author/editor must verify every claim, evidence link, locator, and candidate verdict",
     "rater 1 (Prottoy) has not yet labelled the 216 claims and 180 verifier pairs",
     "no adjudicator has filled adjudication.csv",
-    "defect review is not done; effort totals not yet collected"
+    "defect review is not done; effort totals incomplete (Salman ~10 hours total across both sheets, split not recorded)"
   ],
   "files": {
     "protocol": "benchmark/README.md",
