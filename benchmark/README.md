@@ -29,7 +29,7 @@ as not finished, with the rows that remain.
 
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
-| Prottoy, rater 1 ⏳ | label both sheets alone | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | Fri 11 Dec 2026 |
+| Prottoy, rater 1 ⏳ | label both sheets alone — SciClaimBench 🟢 received 17 Dec 2026 (cleaned); **verifier sheet still pending** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | verifier sheet pending |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Yousuf, verifier ⏳ | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
 | Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
@@ -62,12 +62,20 @@ claim, never one question.
 
 - SciClaimBench: [`private/calibration/sheets/rater2_sci_SA.csv`](private/calibration/sheets/rater2_sci_SA.csv)
 - Verifier audit: [`private/verifier/sheets/rater2_ver_SA.csv`](private/verifier/sheets/rater2_ver_SA.csv)
-  junk preamble rows and blank columns removed, claim/passage text restored from the blank sheet;
-  Salman's labels, confidences and notes are unchanged)
+  (Atik's mechanical cleanup: junk preamble rows and blank columns removed, claim/passage text restored
+  from the blank sheet; Salman's labels, confidences and notes unchanged)
 
-Adjudicators and Atik use those two files for the next step. Salman reported roughly
-10 hours total across both sheets (14 Dec 2026); no per-sheet split or per-item effort
-file was recorded, so his hours are noted here rather than entered item by item.
+**Submitted rater 1 file (received 17 Dec 2026, filed in this folder):**
+
+- SciClaimBench: [`private/calibration/sheets/rater1_sci_PR.csv`](private/calibration/sheets/rater1_sci_PR.csv)
+  (Atik's cleaned copy of Prottoy's upload: `Column 1` dropped, labels lowercased, 5 `contadict` typos
+  corrected to `contradict`; 216 rows, labels support 113 / contradict 62 / neutral 41; confidence and
+  empty notes unchanged)
+- **Verifier audit: still pending** — Prottoy's 180-row verifier sheet (`label` column) is not in yet.
+
+Adjudicators and Atik use those files for the next step. Salman reported roughly 10 hours total across
+both sheets (14 Dec 2026); no per-sheet split or per-item effort file was recorded, so his hours are
+noted here rather than entered item by item. Prottoy's hours are not reported yet.
 
 ## 4. Filling a sheet, first time
 

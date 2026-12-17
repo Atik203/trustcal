@@ -44,10 +44,13 @@ belong to the rater round and were exported empty on purpose.
 
 ## Steps
 
-> **🟢 rater 2 is already in.** Copy Salman's labels from
+> **Rater status.** 🟢 Salman (rater 2) is complete — copy his labels from
 > [`rater2_sci_SA.csv`](../private/calibration/sheets/rater2_sci_SA.csv) (SciClaimBench) and
-> [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (verifier). You still wait for
-> rater 1 before adjudicating any row.
+> [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (verifier).
+> Prottoy (rater 1) has filed his SciClaimBench sheet
+> (`private/calibration/sheets/rater1_sci_PR.csv`); his 180-row verifier sheet is still pending.
+> So SciClaimBench rows can be checked against both raters now, but the verifier book stays
+> blocked until Prottoy's second sheet is in.
 
 1. **Wait for both rater sheets.** Start only when both are in Atik's hands — Salman's are already filed
    here; Prottoy's arrive as `rater1_sci_PR.csv` and `rater1_ver_PR.csv`. Work from the copies Atik gives

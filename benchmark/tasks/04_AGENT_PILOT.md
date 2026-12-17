@@ -35,14 +35,21 @@ Agents may draft. They never produce a label, a gold verdict, or an adjudication
 3. **Check structure:** `python benchmark/validate_items.py check --items <batch> --expect <N> --strict`,
    with 24 for calibration, 180 for the freeze, 300 for the full target. Fix schema errors only — never
    claim text, evidence, a verdict, or a licence.
-4. **Take in the human files.** 🟢 Salman (rater 2) is in: [`private/calibration/sheets/rater2_sci_SA.csv`](../private/calibration/sheets/rater2_sci_SA.csv) and [`private/verifier/sheets/rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (the verifier copy is Atik's mechanically cleaned version; his labels, confidences and notes are unchanged). He reported roughly 10 hours total across both sheets; no per-item effort file was recorded. Members send filled sheets directly; you copy them to the plain names
+4. **Take in the human files.** Members send filled sheets directly; you copy them to the plain names
    (`rater1.csv`, `rater2.csv`, `adjudication.csv`, `effort.csv`) in the sheet folder. A filled sheet never
-   enters a commit. On the verifier sheets the rows carry neutral IDs (`vf-001` … `vf-180`); before you
+   enters a commit. In so far:
+   - 🟢 Salman (rater 2), 14 Dec 2026: `private/calibration/sheets/rater2_sci_SA.csv` and
+     `private/verifier/sheets/rater2_ver_SA.csv` (Atik's mechanically cleaned verifier copy; his labels,
+     confidences and notes unchanged). Roughly 10 hours total reported, no per-item effort file.
+   - Prottoy (rater 1), 17 Dec 2026: `private/calibration/sheets/rater1_sci_PR.csv` (Atik's cleaned copy:
+     labels lowercased, 5 `contadict` -> `contradict`, `Column 1` dropped). His verifier sheet is pending.
+   On the verifier sheets the rows carry neutral IDs (`vf-001` … `vf-180`); before you
    score that audit, translate them back with `benchmark_pair_map.csv` in the private verifier folder,
    because the scorer joins on the original `pair_id`. That map is the only record of the original IDs:
    never publish it. Build `effort.csv` from the raters' and adjudicators' effort files, keeping the
    `cal-*` rows (phases `rater1`, `rater2`, `adjudication`, `defect`); drop the `vf-*` verifier rows
    from that file and report them separately, or they would inflate the item count and deflate h/item.
+
 5. **Score once every sheet is in**, using the exact `next_command` from `status.json`:
 
    ```bash
