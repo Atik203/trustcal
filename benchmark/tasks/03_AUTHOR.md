@@ -9,6 +9,13 @@ has checked it. You are that person, and you are the only one.
 **You are the one role allowed to read the item files.** Raters and adjudicators are blind to them; that is
 why the hub marks them off-limits for everyone else.
 
+> **Status: 🟢 complete.** Yousuf submitted all 24 checklists and `problems_YK.md` on 18 Dec 2026 (PR #55,
+> filed at `private/verification/yousuf/`; Atik's cleaned copy of the problem list merges the repeated
+> headings and adds the `cal-002-a0-c3` row from its checklist). Six problems are flagged for Atik to fix
+> and Yousuf to re-check: `cal-002-a0-c3`, `cal-003-a2-c2`, `cal-008-a1-c2`, `cal-010-a2-c2`,
+> `cal-011-a0-c3`, and the `cal-022` agent-2 answer. Four checklists (cal-005, cal-008, cal-011, cal-018)
+> have a blank signature line; header name and date are filled.
+
 ## Your files
 
 | What | Where |

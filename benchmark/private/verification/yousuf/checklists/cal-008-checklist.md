@@ -1,10 +1,9 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 16/12/2026
+**Date:** 15/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
-
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 
@@ -12,15 +11,14 @@
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-011` |
-| `stratum` | `physics_chemistry` |
+| `item_id` | `cal-008` |
+| `stratum` | `biomedical` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | 3 |
-
+| Claims per position | 3 each |
 
 ## 🧱 Structure
 
@@ -47,150 +45,153 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
-
 ### Claim-by-claim review notes
 
-#### Claim: cal-011-a0-c1
+
+#### Claim: cal-008-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
+- Evidence relevance: PASS — directly contradicts
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — Evidence says the electric field points toward decreasing potential, but the claim says increasing potential
+- Verdict rationale: PASS — correctly reflects the evidence
 - Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-011-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly support
-- Confidence range: PASS (0.93)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS -no issue
 
-#### Claim: cal-011-a0-c3
-
-- Atomic structure: FLAG — Claim combines two relations one is, field lines radiate outward from positive charges and another is terminate on negative charges
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports both relations stated in the claim.
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PARTIAL — Atomicity issue needs review
-
-#### Claim: cal-011-a1-c1
+#### Claim: cal-008-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — verified manually
+- Evidence relevance: PASS — directly contradicts
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — Evidence says equipotential lines are perpendicular to electric field lines, but the claim says parallel
+- Verdict rationale: PASS — correctly reflects the evidence
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+
+#### Claim: cal-008-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly contradicts
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly reflects the evidence
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-008-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — directly reflects the evidence
 - Confidence range: PASS (0.97)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-011-a1-c2
+#### Claim: cal-008-a1-c2
+
+- Atomic structure: FLAG — combines three separate outcomes (fasting glucose, LDL, and triglycerides)
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both passages support the reported outcomes
+- Original quotation: PASS - verified manually
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — no significant differences were reported in the three outcomes
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PARTIAL — atomicity issue needs review
+
+
+#### Claim: cal-008-a1-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
+- Evidence relevance: PASS — directly supports
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly support
+- Verdict rationale: PASS — correctly reflects the evidence
+- Confidence range: PASS (0.94)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-008-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly refuses
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly reflects the evidence
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-011-a1-c3
+#### Claim: cal-008-a2-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — Evidence discusses electric field direction and magnitude but not the vector sum of fields from multiple charges
+- Evidence relevance: PASS — directly contradicts
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly reflects the evidence
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-008-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — reports total participants but does not establish the claimed per-group threshold
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — Evidence neither supports nor contradicts the claim about the vector sum of electric fields
-- Confidence range: PASS (0.82)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PARTIAL
-
-#### Claim: cal-011-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.97)
+- Verdict rationale: PASS — correctly reflects why the evidence neither establishes nor refutes the claim
+- Confidence range: PASS (0.84)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-
-#### Claim: cal-011-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-011-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.93)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
 
 ## 📜 Source
 
 - [x] `source.kind` is `original` or `adapted`.
 - [x] Original items use `CC BY 4.0`.
-- [x] Adapted items list citation, locator, licence, and what changed.
+- [n/a] Adapted items list citation, locator, licence, and what changed.
 - [x] No GPQA, HLE, or MMLU-Pro test text in the item.
 - [x] No SciFact claim or passage text in the item.
 - [x] No PII, private data, or model output in the item.
@@ -198,8 +199,8 @@
 ## 📝 Problems found
 
 | Claim or item | Problem | Suggested fix |
-| `cal-011-a0-c3` | Claim combines two relations one is field lines radiate outward from positive charges and another is terminate on negative charges | review whether it should be split into two atomic claims |
-| | | |
+| --- | --- | --- |
+| `cal-008-a1-c2` | Combines three separate outcomes: fasting glucose, LDL cholesterol, and triglycerides. This may violate the atomicity requirement. | Need review and consider splitting it into three atomic claims. |
 | | | |
 | | | |
 

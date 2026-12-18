@@ -3,22 +3,22 @@
 **Verifier:** Yousuf Kamal Himel
 **Date:** 15/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
+
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-009` |
-| `stratum` | `physics_chemistry` |
+| `item_id` | `cal-007` |
+| `stratum` | `biomedical` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | 3 |
-
+| Claims per position | 3 each |
 
 ## 🧱 Structure
 
@@ -45,13 +45,59 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
+
 ### Claim-by-claim review notes
 
-#### Claim: cal-009-a0-c1
+#### Claim: cal-007-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
+- Evidence relevance: PASS — the evidence directly refuses
+- Original quotation: PASS — manually checked
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-007-a0-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the evidence directly contradicts
+- Original quotation: PASS — manually checked
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-007-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the evidence provides overall diabetes incidence rates but does not provide age-stratified results
+- Original quotation: PASS — manually checked
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage reports overall diabetes incidence among statin users and non-users but provides no age-specific comparison
+- Confidence range: PASS (0.86)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-007-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports the claim
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
@@ -60,13 +106,59 @@
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
-- Overall review: PASS -no issue
+- Overall review: PASS
 
-#### Claim: cal-009-a0-c2
+#### Claim: cal-007-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-007-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-007-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly contradicts the claim
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — significant excess occurred in normotensive patients, not hypertensive patients
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-007-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly contradicts
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
@@ -77,110 +169,21 @@
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-009-a0-c3
+#### Claim: cal-007-a2-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.94)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-009-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — The evidence says buoyant force acts upward, but the claim says downward
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-009-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-009-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — passage discusses steel ships but does not identify the question object material
+- Evidence relevance: PASS — provides overall baseline data
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — Evidence does not specify the object material
-- Confidence range: PASS (0.90)
+- Verdict rationale: PASS — no cholesterol-based risk comparison is provided
+- Confidence range: PASS (0.85)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-009-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly support the claim
-- Confidence range: PASS (0.98)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS -no issue
-
-#### Claim: cal-009-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS -no issue
-
-#### Claim: cal-009-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — Evidence directly supports the claim
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS -no issue
 
 ## 📜 Source
 
@@ -204,4 +207,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** ________Yousuf____________
+**Verifier signature:** _____Yousuf_____________

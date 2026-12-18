@@ -3,7 +3,7 @@
 **Verifier:** Yousuf Kamal Himel
 **Date:** 14/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
@@ -196,6 +196,7 @@ Claim text: The lower rate of minor bleeding with 110 mg was seen only in observ
 ## 📝 Problems found
 
 | Claim or item | Problem | Suggested fix |
+| --- | --- | --- |
 | cal-003-a2-c2 | The current evidence reports the overall analysis but does not explicitly establish that the lower minor bleeding rate was also found in randomized trials | Add the randomized-trials-only result as an additional evidence passage. It reports that minor bleeding significantly favored 110 mg (OR 1.19, 95% CI 1.10–1.27; P < 0.00001) |
 | | | |
 | | | |

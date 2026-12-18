@@ -3,17 +3,17 @@
 **Verifier:** Yousuf Kamal Himel
 **Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-018` |
+| `item_id` | `cal-020` |
 | `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes |
+| Options present | yes (4 options) |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
@@ -45,136 +45,138 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-018-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both show that non-negative weights are required
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — dijkstra algorithm needs non-negative edge weights to guarantee correct results
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-018-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — the first passage explains why non-negative edge costs are needed
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — a negative edge can make an already-finalized distance incorrect
-- Confidence range: PASS (0.90)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-018-a0-c3
+#### Claim: cal-020-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage mentions uniform cost search but does not compare it with BFS
+- Evidence relevance: PASS — the passage directly support
 - Original quotation: PASS — manually verified
 - Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage mentions uniform cost search but says nothing about bfs or its speed
-- Confidence range: PASS (0.80)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-018-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages show better time bounds for different implementations
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — dijkstra's running time can be better than Θ(V(square)) with other priority queues
-- Confidence range: PASS (0.93)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-018-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly explains why linear search leads to Θ(V(square)) time
-- Original quotation: PASS — manually verified
-- Source locator: PASS — manually verified.
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.90)
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-018-a1-c3
+#### Claim: cal-020-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage discusses the simplest implementation and dense graphs but not fibonacci heaps or sparse graphs
-- Original quotation: PASS — manually verified in the source.
-- Source locator: PASS — manually verified.
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage discuss about dense graphs  but not fibonacci heaps or sparse-graph optimality
-- Confidence range: PASS (0.78)
+- Evidence relevance: PASS — the passage directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified in the source.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.94)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-018-a2-c1
+#### Claim: cal-020-a0-c3
 
 - Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages describe dijkstra's use with non-negative edge weights
-- Original quotation: PASS — both manually verified
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support the claim
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS — both passages describe dijkstra's algorithm for graphs with non-negative edge weights
+- Verdict rationale: PASS
 - Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-018-a2-c2
+#### Claim: cal-020-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages give the running-time bound for heap-based implementations
+- Evidence relevance: PASS — the first passage directly gives merge sort's average-case comparison complexity
 - Original quotation: PASS — both quotations manually verified
 - Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.93)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence states O(n log n), not O(n) for average-case comparisons
+- Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
-- Overall review: PASS - no issue
+- Overall review: PASS
 
-#### Claim: cal-018-a2-c3
+#### Claim: cal-020-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
+- Evidence relevance: PASS — the passage directly contradicts the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the passage identifies Ω(n log n) as an average-case lower bound
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-020-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — the passage discusses comparison counts not auxiliary space
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage says nothing about merge sorts auxiliary space
+- Confidence range: PASS (0.82)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-020-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage identifies counting sort as a non-comparison sort that can run in linear time
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.90)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-020-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage compares the lower bound with the proven minimum for 13 elements
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the passage states that the proven minimum is 34 not 33
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-020-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.92)
+- Confidence range: PASS (0.93)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
@@ -202,4 +204,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** ____________________
+**Verifier signature:** _______Yousuf_____________

@@ -31,7 +31,7 @@ as not finished, with the rows that remain.
 | --- | --- | --- | --- | --- |
 | Prottoy, rater 1 ⏳ | label both sheets alone — SciClaimBench 🟢 received 17 Dec 2026 (cleaned); **verifier sheet still pending** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | verifier sheet pending |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
-| Yousuf, verifier ⏳ | check the 24 drafted items | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | Fri 4 Dec 2026 |
+| Yousuf, verifier 🟢 | check the 24 drafted items — **complete, 24 checklists + problem list received 18 Dec 2026 (6 problems flagged)** | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | 🟢 Complete |
 | Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
 | Atik, benchmark owner ⏳ | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
 
@@ -76,6 +76,18 @@ claim, never one question.
 Adjudicators and Atik use those files for the next step. Salman reported roughly 10 hours total across
 both sheets (14 Dec 2026); no per-sheet split or per-item effort file was recorded, so his hours are
 noted here rather than entered item by item. Prottoy's hours are not reported yet.
+
+**Submitted verifier files (received 18 Dec 2026 via PR #55, filed in this folder):**
+
+- 24 item checklists: `private/verification/yousuf/checklists/cal-001-checklist.md` … `cal-024-checklist.md`
+- Problem list: [`private/verification/yousuf/problems_YK.md`](private/verification/yousuf/problems_YK.md)
+  (Atik's cleaned copy: repeated section headings merged into one table; added the `cal-002-a0-c3` row
+  from its checklist; problem wording unchanged)
+- Six problems flagged for Atik to fix and Yousuf to re-check: `cal-002-a0-c3` (wording unclear),
+  `cal-003-a2-c2` (needs the randomised-trials-only passage), `cal-008-a1-c2` (three outcomes in one
+  claim), `cal-010-a2-c2` (compound claim), `cal-011-a0-c3` (two relations in one claim), and the `cal-022`
+  agent-2 answer (birthday-attack threshold inconsistent with its own evidence).
+- **Atik only** — these files quote gold verdicts and rationales; raters and adjudicators never open them.
 
 ## 4. Filling a sheet, first time
 
@@ -157,6 +169,7 @@ no-go markers and are not built.
 | `private/calibration/sheets/`, `private/verifier/sheets/` | the blank sheets: two per round plus the adjudication file | **raters see only their own; adjudicators see the adjudication files** |
 | `private/calibration_items.jsonl` | the 24 drafted items **with gold answers** | **Yousuf and Atik only** |
 | `private/calibration_*.jsonl` | the same items split by subject | **Yousuf and Atik only** |
+| `private/verification/yousuf/` | Yousuf's 24 item checklists and problem list **with gold verdicts** | **Yousuf and Atik only** |
 | `private/freeze180/`, `private/full300/` | the 180 and 300 batches, not in play yet | **Atik only** |
 | `private/pilot/` | the finished pilot batch | Atik only |
 | the verifier answer key | held by Atik outside this folder | **Atik only, never anyone else** |

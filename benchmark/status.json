@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-17",
+  "snapshot": "2026-12-18",
   "gate": "SciClaimBench 24-item calibration",
   "target_items": 24,
   "strata": {
@@ -14,17 +14,18 @@
   "human_label_rows": 612,
   "real_items": 24,
   "placeholders": 0,
-  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026 (216 SciClaimBench + 180 verifier labels; ~10 h total reported). Rater 1 (Prottoy) submitted SciClaimBench only 17 Dec 2026: 216 verdicts, filed as benchmark/private/calibration/sheets/rater1_sci_PR.csv (Atik's cleaned copy: labels lowercased, 5 'contadict' -> 'contradict', 'Column 1' dropped; confidence 0.9/0.5, notes empty). His 180-row verifier sheet is still pending. Verification and adjudication still pending.",
+  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026 (216 SciClaimBench + 180 verifier labels; ~10 h total reported). Rater 1 (Prottoy) submitted SciClaimBench only 17 Dec 2026: 216 verdicts, filed as benchmark/private/calibration/sheets/rater1_sci_PR.csv (Atik's cleaned copy: labels lowercased, 5 'contadict' -> 'contradict', 'Column 1' dropped; confidence 0.9/0.5, notes empty). His 180-row verifier sheet is still pending. Verifier (Yousuf) submitted all 24 item checklists and problems_YK.md 18 Dec 2026 (PR #55): 216 claims reviewed, 6 problems flagged (cal-002-a0-c3, cal-003-a2-c2, cal-008-a1-c2, cal-010-a2-c2, cal-011-a0-c3, cal-022 agent-2 answer); 4 checklists (cal-005, cal-008, cal-011, cal-018) have blank signature lines. Adjudication still pending.",
   "target_kappa": 0.75,
   "max_defect_rate": 0.15,
   "max_unresolved_rate": 0.05,
   "max_h_attempt_hours": 2.0,
   "blocked": true,
   "blocked_on": [
-    "author/editor must verify every claim, evidence link, locator, and candidate verdict",
+    "Atik must resolve Yousuf's 6 flagged problems and Yousuf re-check changed rows",
     "rater 1 (Prottoy) has submitted SciClaimBench only; his 180 verifier pairs are still pending",
     "adjudicators wait for both rater 1 sheets (SciClaimBench: agreement rows can be copied now; verifier: blocked)",
-    "defect review is not done; effort totals incomplete (Salman ~10 h; Prottoy not reported)"
+    "defect review is not done; effort totals incomplete (Salman ~10 h; Prottoy not reported)",
+    "open owner questions from the earlier dry run not escalated in Yousuf's final list: cal-001 quotation wording (a0-c1 'among those' vs a1-c2/a2-c2 'in those'), and 97/234 evidence passages under share-alike or non-commercial licences while item-level licence is CC BY 4.0"
   ],
   "files": {
     "protocol": "benchmark/README.md",
@@ -38,7 +39,9 @@
     "annotator_guide": "benchmark/MEMBER_GUIDE.md",
     "submitted_rater2_sci": "benchmark/private/calibration/sheets/rater2_sci_SA.csv",
     "submitted_rater2_ver": "benchmark/private/verifier/sheets/rater2_ver_SA.csv",
-    "submitted_rater1_sci": "benchmark/private/calibration/sheets/rater1_sci_PR.csv"
+    "submitted_rater1_sci": "benchmark/private/calibration/sheets/rater1_sci_PR.csv",
+    "submitted_verifier_checklists": "benchmark/private/verification/yousuf/checklists/",
+    "submitted_verifier_problems": "benchmark/private/verification/yousuf/problems_YK.md"
   },
   "next_command": "python benchmark/validate_items.py score --rater1 benchmark/private/calibration/sheets/rater1.csv --rater2 benchmark/private/calibration/sheets/rater2.csv --adjudication benchmark/private/calibration/sheets/adjudication.csv --effort benchmark/private/calibration/sheets/effort.csv --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05"
 }

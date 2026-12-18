@@ -1,23 +1,25 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 17/12/2026
+**Date:** 18/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
+
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-015` |
-| `stratum` | `physics_chemistry` |
+| `item_id` | `cal-022` |
+| `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes |
+| Options present | yes (4 options) |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | 3 each |
+| Claims per position | 3 |
+
 
 ## 🧱 Structure
 
@@ -46,117 +48,71 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-015-a0-c1
+#### Claim: cal-022-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly addresses the effect of intensity on maximum kinetic energy
+- Evidence relevance: PASS — the passage directly support
 - Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS —evidence says maximum kinetic energy does not depend on intensity which is opposite to the claim
-- Confidence range: PASS (0.98)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-015-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — evidence directly supports the claim
-- Original quotation: PASS — Manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.98)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-015-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — Evidence defines the photoelectric effect but does not discuss solar cells
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS —evidence defines the effect but says nothing about its use in solar cells
-- Confidence range: PASS (0.93)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
-#### Claim: cal-015-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — equation directly shows how work function affects maximum kinetic energy
-- Original quotation: PASS — Manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — fixed frequency a larger work function lowers maximum kinetic energy which is opposite to the claim
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-015-a1-c2
+#### Claim: cal-022-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS —evidence directly support
-- Original quotation: PASS —verified manually
+- Evidence relevance: PASS — the passage directly gives the number of pairs among 23 people
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.98)
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-015-a1-c3
+#### Claim: cal-022-a0-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — evidence describes the characteristics of the photoelectric effect but does not mention Einstein or 1905
-- Original quotation: PASS — Manually verified
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — evidence discusses the effect's characteristics but says nothing about Einstein or the year 1905
+- Evidence relevance: PASS — the passage directly gives the average number as approximately 24.61659
+- Original quotation: PASS — manually verified
+- Source locator: PASS — section manually verified.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
 - Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-015-a2-c1
+#### Claim: cal-022-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — Manually verified
+- Evidence relevance: PASS — the passage directly contradicts the claim
+- Original quotation: PASS — manually verified
 - Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.98)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence states that 23 people are enough for a probability above 50%, not 183
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-015-a2-c2
+#### Claim: cal-022-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS —equation directly supports the relationship between work function and maximum kinetic energy
+- Evidence relevance: PASS — the passage directly shows the 6.1% probability for 23 people
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
@@ -167,23 +123,68 @@
 - Wording clarity: PASS
 - Overall review: PASS
 
-
-#### Claim: cal-015-a2-c3
+#### Claim: cal-022-a1-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — evidence directly support
-- Original quotation: PASS — Manually verified
-- Source locator: PASS
+- Evidence relevance: PASS — the passage directly support the 253-person threshold
+- Original quotation: PASS — manually verified
+- Source locator: PASS —
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.98)
+- Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
 
+#### Claim: cal-022-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly supports the 2^(l/2) collision bound
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.94)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+
+#### Claim: cal-022-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage gives the 64-bit collision attempt count and the birthday-bound formula
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-022-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — the passage discusses the birthday-bound attempt count but does not address memory usage
+- Original quotation: PASS —verified manually
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage gives an attempt-count formula but provides no information about memory usage
+- Confidence range: PASS (0.80)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
 
 ## 📜 Source
 
@@ -198,13 +199,12 @@
 
 | Claim or item | Problem | Suggested fix |
 | --- | --- | --- |
-| | | |
-| | | |
-| | | |
+| cal-022 (Agent 2 answer) | The answer states that a birthday attack needs about 2^(l-1) evaluations for a 50% collision probability, but Claim cal-022-a2-c1 and its evidence give the correct threshold as 2^(l/2), this creates an inconsistency between the agent's answer and its own evidence. | Review the agent's answer and correct the collision threshold to 2^(l/2), if the answer is intended to describe a 50% collision probability |
+
 
 ## 📤 Sign-off
 
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** _______Yousuf_____________
+**Verifier signature:** ______Yousuf______________

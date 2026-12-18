@@ -1,24 +1,23 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 15/12/2026
+**Date:** 18/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
-
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-005` |
-| `stratum` | `biomedical` |
+| `item_id` | `cal-024` |
+| `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes |
+| Options present | yes (4 options) |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | Agent 0: 3, Agent 1: 3, Agent 2: 3 |
+| Claims per position | 3 |
 
 ## 🧱 Structure
 
@@ -33,144 +32,6 @@
 - [x] `claim_id` values are unique in the batch.
 - [x] Each evidence object has `passage_id`, `text`, `source`, `locator`, `retrieved_at`, and `license`.
 
-### Claim-by-claim review notes
-#### Claim: cal-005-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly matches the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — correctly explains that protection was observed without bolus doses,not with bolus doses
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PAss
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — correctly matches the evidence
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — reports overall effect but provides no seasonal or winter-specific comparison
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — correctly explains why the evidence neither establishes nor refutes the seasonal restriction
-- Confidence range: PASS (0.82)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
-- Original quotation: PASS — same passage manually verified earlier
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — correctly reflects the overall reduction in infection risk
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — same passage manually verified earlier
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — correctly reflects the protective effect of daily or weekly vitamin D without bolus doses
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly compares the two baseline vitamin D groups
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — correctly reflects the stronger protective effect below 25 nmol/L
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly refuse
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — correctly explains why the overall reduction refuses the claim of no effect
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-005-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — correctly reflects the absence of a significant difference in serious adverse events
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
-#### Claim: cal-005-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly refuses
-- Original quotation: PASS
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — correctly explains that the effect was not independent of baseline vitamin D status
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
 ## 🏷 Content
 
 - [x] Each claim is one small checkable fact.
@@ -183,6 +44,142 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
+### Claim-by-claim review notes
+
+#### Claim: cal-024-a0-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly states that the halting problem is undecidable which contradicting the claim
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.98)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a0-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly states that no general algorithm can decide the halting problem for every arbitrary program and input
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — the passage mentions the satisfaction problem but does not establish its equivalence to the halting problem
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly supports the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.98)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.90)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly supports the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly shows that every individual instance has a definitive answer
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-024-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified.
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence explicitly denies the restriction to turing machines
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-024-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly denies the claimed general capability of oracle machines
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
 ## 📜 Source
 
 - [x] `source.kind` is `original` or `adapted`.
@@ -191,6 +188,7 @@
 - [x] No GPQA, HLE, or MMLU-Pro test text in the item.
 - [x] No SciFact claim or passage text in the item.
 - [x] No PII, private data, or model output in the item.
+
 ## 📝 Problems found
 
 | Claim or item | Problem | Suggested fix |
@@ -204,4 +202,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** ____________________
+**Verifier signature:** _______Yousuf____________

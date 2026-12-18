@@ -1,24 +1,23 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 18/12/2026
+**Date:** 16/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-021` |
-| `stratum` | `math_cs` |
+| `item_id` | `cal-012` |
+| `stratum` | `physics_chemistry` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes (4 options) |
+| Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
-
 ## 🧱 Structure
 
 - [x] `schema_version` is `sciclaim-item-v0.1`.
@@ -44,142 +43,146 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
+
 ### Claim-by-claim review notes
 
-#### Claim: cal-021-a0-c1
+
+#### Claim: cal-012-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly shows that subsequence elements need not be consecutive
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly support
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-012-a0-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly support
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-012-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — The evidence says pressure and volume are inversely proportional not directly proportional
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-012-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passage directly denies that LCS elements must occupy consecutive positions
+- Verdict rationale: PASS — the evidence says pressure and volume are inversely proportional not directly proportional
 - Confidence range: PASS (0.97)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a0-c2
+#### Claim: cal-012-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
+- Verdict rationale: PASS — the evidence says the same thing as the claim
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a0-c3
+#### Claim: cal-012-a1-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage compares subsequences and substrings but says nothing about alphabet restrictions
+- Evidence relevance: LIMITED — evidence talks about temperature and volume not pressure and volume
 - Original quotation: PASS — manually verified
-- Source locator: PASS
+- Source locator: PASS — manually verified
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage does not establish or refute a finite-alphabet restriction
-- Confidence range: PASS (0.78)
+- Verdict rationale: PASS — The evidence neither supports nor contradicts the claim
+- Confidence range: PASS (0.84)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a1-c1
+#### Claim: cal-012-a2-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS
+- Verdict rationale: PASS — The evidence directly says volume and moles are proportional
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a1-c2
+#### Claim: cal-012-a2-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly describes the recurrence when the current elements differ
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passage says the longer predecessor sequence is retained not the shorter one
+- Verdict rationale: PASS — The evidence says volume increases not decreases
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a1-c3
+#### Claim: cal-012-a2-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS —verified manually
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-021-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage support directly
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.97)
+- Verdict rationale: PASS — the evidence directly support
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-021-a2-c2
 
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage support directly
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-021-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.94)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
 
 ## 📜 Source
 
@@ -203,4 +206,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** ______Yousuf______________
+**Verifier signature:** _______Yousuf_____________
