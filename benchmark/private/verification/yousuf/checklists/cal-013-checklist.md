@@ -3,21 +3,20 @@
 **Verifier:** Yousuf Kamal Himel
 **Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-020` |
-| `stratum` | `math_cs` |
+| `item_id` | `cal-013` |
+| `stratum` | `physics_chemistry` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes (4 options) |
+| Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
-
 ## 🧱 Structure
 
 - [x] `schema_version` is `sciclaim-item-v0.1`.
@@ -45,138 +44,137 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-020-a0-c1
+#### Claim: cal-013-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS — manually verified
+- Evidence relevance: PASS
+- Original quotation: PASS —manually verified in the original source
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS
+- Verdict rationale: PASS — the evidence directly support
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-020-a0-c2
+#### Claim: cal-013-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS — manually verified
-- Source locator: PASS — manually verified in the source.
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
+- Evidence relevance: PASS
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence says horizontal velocity remains equal to its initial value, contradicting the claim that it is zero
 - Confidence range: PASS (0.94)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-020-a0-c3
+#### Claim: cal-013-a0-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-020-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — the first passage directly gives merge sort's average-case comparison complexity
-- Original quotation: PASS — both quotations manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states O(n log n), not O(n) for average-case comparisons
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-020-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly contradicts the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passage identifies Ω(n log n) as an average-case lower bound
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-020-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage discusses comparison counts not auxiliary space
+- Evidence relevance: LIMITED — The evidence discusses neglecting air resistance but does not discuss about its effect on projectile range
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage says nothing about merge sorts auxiliary space
-- Confidence range: PASS (0.82)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-020-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage identifies counting sort as a non-comparison sort that can run in linear time
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
+- Verdict rationale: PASS — The evidence neither supports nor contradicts the claim about range
 - Confidence range: PASS (0.90)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-
-#### Claim: cal-020-a2-c2
+#### Claim: cal-013-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage compares the lower bound with the proven minimum for 13 elements
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS — Section 4.3.
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence states that vertical acceleration is −g so acceleration is not zero at the apex
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-013-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
 - Original quotation: PASS — manually verified
 - Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passage states that the proven minimum is 34 not 33
-- Confidence range: PASS (0.97)
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — The evidence directly support
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-013-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — evidence defines projectile motion but does not address the time taken to rise and fall
+- Original quotation: PASS — manually verified
+- Source locator: PASS — Section 4.3.
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — defines projectile motion but provides no information about equal ascent and descent times
+- Confidence range: PASS (0.88)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-013-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS — Section 4.3.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — the evidence support the claim
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-013-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — The evidence direct support
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
 
-#### Claim: cal-020-a2-c3
+#### Claim: cal-013-a2-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS — manually verified
+- Evidence relevance: PASS
+- Original quotation: PASS — Manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.93)
+- Verdict rationale: PASS — The evidence support the claim
+- Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
@@ -204,4 +202,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** _______Yousuf_____________
+**Verifier signature:** _____Yousuf_______________

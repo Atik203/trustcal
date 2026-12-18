@@ -1,26 +1,23 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 15/12/2026
+**Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
-
-
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-006` |
-| `stratum` | `biomedical` |
+| `item_id` | `cal-016` |
+| `stratum` | `physics_chemistry` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | Agent 0: 3, Agent 1: 3, Agent 2: 3 |
-
+| Claims per position | 3 |
 ## 🧱 Structure
 
 - [x] `schema_version` is `sciclaim-item-v0.1`.
@@ -48,141 +45,141 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-006-a0-c1
+#### Claim: cal-016-a0-c1
 
 - Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both refuse the claim
-- Original quotation: PASS — both manually checked
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly contradicts the claim
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — correctly identifies muscle-related symptoms as the most common side effect and rhabdomyolysis as less common
+- Verdict rationale: PASS — the evidence states oxidation occurs at the anode which is opposite to the claim
+- Confidence range: PASS (0.99)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-016-a0-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.99)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-016-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — explains the anode but does not mention cell potential
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified.
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage gives no cell potential or voltage
 - Confidence range: PASS (0.94)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
-- Wording clarity: PASS — clear and understandable.
-- Excerpt formatting: PASS
+- Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-006-a0-c2
+#### Claim: cal-016-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly support
-- Original quotation: PASS — manually checked
+- Evidence relevance: PASS —directly contradict the claim
+- Original quotation: PASS — verified manually
 - Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — the evidence directly supports the claim
-- Confidence range: PASS (0.96)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the evidence states that electrons flow from the anode to the cathode which is basically opposite to the claim
+- Confidence range: PASS (0.99)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-006-a0-c3
+#### Claim: cal-016-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.99)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-016-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — describes electrode reactions but does not mention the alternative name "voltaic cell"
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the evidence provides the annual frequency of muscle-related side effects among patients receiving standard statin doses but does not establish whether these effects occur only with simvastatin
-- Confidence range: PASS (0.84)
+- Verdict rationale: PASS — the passage does not state whether a galvanic cell is also called a voltaic cell
+- Confidence range: PASS (0.93)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-006-a1-c1
+#### Claim: cal-016-a2-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly contradicts the claim
-- Original quotation: PASS — manually checked
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS -the evidence explicitly states that muscle-related symptoms are the most common side effect associated with statin use, contradicting the claim that statin therapy is not associated with them.
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-006-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly support
-- Original quotation: PASS — manually checked
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.96)
+- Confidence range: PASS (0.99)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
-- Overall review: PASS
+- Overall review: PASS -no issue
 
-#### Claim: cal-006-a1-c3
+
+#### Claim: cal-016-a2-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly support the claim
-- Original quotation: PASS — manually checked
+- Evidence relevance: PASS — directly supports
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.95)
+- Confidence range: PASS (0.99)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-006-a2-c1
+#### Claim: cal-016-a2-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly support
-- Original quotation: PASS — manually checked
-- Source locator: PASS
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified.
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.97)
+- Confidence range: PASS (0.99)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
-
-#### Claim: cal-006-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly support
-- Original quotation: PASS — manually checked
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-006-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually checked
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
 
 
 ## 📜 Source

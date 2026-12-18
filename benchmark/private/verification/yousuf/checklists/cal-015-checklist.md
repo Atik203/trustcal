@@ -1,18 +1,17 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 15/12/2026
+**Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
-
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-007` |
-| `stratum` | `biomedical` |
+| `item_id` | `cal-015` |
+| `stratum` | `physics_chemistry` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
@@ -45,144 +44,145 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
-
 ### Claim-by-claim review notes
 
-#### Claim: cal-007-a0-c1
+#### Claim: cal-015-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly refuses
-- Original quotation: PASS — manually checked
+- Evidence relevance: PASS — directly addresses the effect of intensity on maximum kinetic energy
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.97)
+- Verdict rationale: PASS —evidence says maximum kinetic energy does not depend on intensity which is opposite to the claim
+- Confidence range: PASS (0.98)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-007-a0-c2
+#### Claim: cal-015-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence directly contradicts
-- Original quotation: PASS — manually checked
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-007-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the evidence provides overall diabetes incidence rates but does not provide age-stratified results
-- Original quotation: PASS — manually checked
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage reports overall diabetes incidence among statin users and non-users but provides no age-specific comparison
-- Confidence range: PASS (0.86)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-007-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — manually verified
+- Evidence relevance: PASS — evidence directly supports the claim
+- Original quotation: PASS — Manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.97)
+- Confidence range: PASS (0.98)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-007-a1-c2
+#### Claim: cal-015-a0-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-007-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-007-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly contradicts the claim
+- Evidence relevance: LIMITED — Evidence defines the photoelectric effect but does not discuss solar cells
 - Original quotation: PASS — verified manually
 - Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — significant excess occurred in normotensive patients, not hypertensive patients
-- Confidence range: PASS (0.97)
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS —evidence defines the effect but says nothing about its use in solar cells
+- Confidence range: PASS (0.93)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
 
-#### Claim: cal-007-a2-c2
+#### Claim: cal-015-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly contradicts
-- Original quotation: PASS — manually verified
+- Evidence relevance: PASS — equation directly shows how work function affects maximum kinetic energy
+- Original quotation: PASS — Manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
+- Verdict rationale: PASS — fixed frequency a larger work function lowers maximum kinetic energy which is opposite to the claim
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-007-a2-c3
+#### Claim: cal-015-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — provides overall baseline data
-- Original quotation: PASS — manually verified
+- Evidence relevance: PASS —evidence directly support
+- Original quotation: PASS —verified manually
 - Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — no cholesterol-based risk comparison is provided
-- Confidence range: PASS (0.85)
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.98)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
+
+#### Claim: cal-015-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — evidence describes the characteristics of the photoelectric effect but does not mention Einstein or 1905
+- Original quotation: PASS — Manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — evidence discusses the effect's characteristics but says nothing about Einstein or the year 1905
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-015-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — Manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.98)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-015-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS —equation directly supports the relationship between work function and maximum kinetic energy
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-015-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — evidence directly support
+- Original quotation: PASS — Manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.98)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
 
 
 ## 📜 Source
@@ -207,4 +207,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** _____Yousuf_____________
+**Verifier signature:** _______Yousuf_____________

@@ -43,6 +43,8 @@ Agents may draft. They never produce a label, a gold verdict, or an adjudication
      confidences and notes unchanged). Roughly 10 hours total reported, no per-item effort file.
    - Prottoy (rater 1), 17 Dec 2026: `private/calibration/sheets/rater1_sci_PR.csv` (Atik's cleaned copy:
      labels lowercased, 5 `contadict` -> `contradict`, `Column 1` dropped). His verifier sheet is pending.
+   - 🟢 Yousuf (verifier), 18 Dec 2026: all 24 item checklists and `problems_YK.md` filed at
+     `private/verification/yousuf/`; 6 problems flagged for Atik to fix and Yousuf to re-check.
    On the verifier sheets the rows carry neutral IDs (`vf-001` … `vf-180`); before you
    score that audit, translate them back with `benchmark_pair_map.csv` in the private verifier folder,
    because the scorer joins on the original `pair_id`. That map is the only record of the original IDs:

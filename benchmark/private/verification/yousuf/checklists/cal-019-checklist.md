@@ -3,21 +3,22 @@
 **Verifier:** Yousuf Kamal Himel
 **Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-016` |
-| `stratum` | `physics_chemistry` |
+| `item_id` | `cal-019` |
+| `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
+
 ## 🧱 Structure
 
 - [x] `schema_version` is `sciclaim-item-v0.1`.
@@ -43,69 +44,11 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
+
+
 ### Claim-by-claim review notes
 
-#### Claim: cal-016-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly contradicts the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states oxidation occurs at the anode which is opposite to the claim
-- Confidence range: PASS (0.99)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-016-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — manually verified
-- Source locator: PASS — manually verified.
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.99)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-016-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — explains the anode but does not mention cell potential
-- Original quotation: PASS — manually verified
-- Source locator: PASS — manually verified.
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage gives no cell potential or voltage
-- Confidence range: PASS (0.94)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-016-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS —directly contradict the claim
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states that electrons flow from the anode to the cathode which is basically opposite to the claim
-- Confidence range: PASS (0.99)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-016-a1-c2
+#### Claim: cal-019-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
@@ -114,73 +57,130 @@
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.99)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS -no issue
-
-#### Claim: cal-016-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — describes electrode reactions but does not mention the alternative name "voltaic cell"
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage does not state whether a galvanic cell is also called a voltaic cell
-- Confidence range: PASS (0.93)
+- Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-016-a2-c1
+#### Claim: cal-019-a0-c2
 
 - Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
-- Original quotation: PASS — manually verified
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — the passages distinguish Prim's and Kruskal's running times
+- Original quotation: PASS — both manually verified
 - Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.99)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the Fibonacci-heap bound is for Prim's algorithm, not Kruskal's
+- Confidence range: PASS (0.90)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
-- Overall review: PASS -no issue
-
-
-#### Claim: cal-016-a2-c2
+- Overall review: PASS
+#### Claim: cal-019-a0-c3
 
 - Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports
-- Original quotation: PASS — manually verified
+- Evidence count: PASS (2)
+- Evidence relevance: LIMITED — the first passage shows a vertex-based alternative and the second only describes initialization
+- Original quotation: PASS — both verfied manually
 - Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.99)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — Prim can use a vertex-based approach so sorting all edges is not required
+- Confidence range: PASS (0.88)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-016-a2-c3
+#### Claim: cal-019-a1-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly supports the claim
+- Evidence relevance: PASS — directly supports both
 - Original quotation: PASS — manually verified
 - Source locator: PASS — manually verified.
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.99)
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
+#### Claim: cal-019-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports both time-complexity forms
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-019-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-019-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.94)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-019-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both passages contradict
+- Original quotation: PASS — both manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — Kruskal uses sorting and disjoint sets and its stated time bound is O(E log E)
+- Confidence range: PASS (0.91)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-019-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — the passage discusses Prim's algorithm on dense graphs but not a comparison with Kruskal on sparse graphs
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.78)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
 
 ## 📜 Source
 

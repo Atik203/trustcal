@@ -1,20 +1,20 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 17/12/2026
+**Date:** 18/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-017` |
+| `item_id` | `cal-021` |
 | `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes |
+| Options present | yes (4 options) |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
@@ -44,75 +44,29 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
-
 ### Claim-by-claim review notes
 
-#### Claim: cal-017-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS —both directly contradict the claim
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passages describe P versus NP as an unsolved problem, not as something proved by the Cook–Levin theorem
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-017-a0-c2
+#### Claim: cal-021-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly contradicts the claim
+- Evidence relevance: PASS — the passage directly shows that subsequence elements need not be consecutive
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states that finding a deterministic polynomial-time algorithm for SAT remains an unsolved problem
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-017-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — gives the general definition of NP but does not mention SAT or the Cook–Levin theorem
-- Original quotation: PASS — manually verified
-- Source locator: PASS — manually verified.
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage gives the general definition of NP but does not establish or refute this specific claim about SAT
-- Confidence range: PASS (0.80)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-017-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages directly support the claim
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — the first passage states both requirements for SAT to be np-complete and the second confirms that sat is np-complete
+- Verdict rationale: PASS — the passage directly denies that LCS elements must occupy consecutive positions
 - Confidence range: PASS (0.97)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-017-a1-c2
+#### Claim: cal-021-a0-c2
 
 - Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages support the claim
-- Original quotation: PASS — both manually verified
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
@@ -122,61 +76,106 @@
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-017-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages support
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.92)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-017-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (2)
-- Evidence relevance: PASS — both passages contradict the claim
-- Original quotation: PASS — both manually verified
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — Cook proved SAT was NP-complete first, Karp later proved other problems were NP-complete
-- Confidence range: PASS (0.93)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-017-a2-c2
+#### Claim: cal-021-a0-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS — directly support
+- Evidence relevance: LIMITED — the passage compares subsequences and substrings but says nothing about alphabet restrictions
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage does not establish or refute a finite-alphabet restriction
+- Confidence range: PASS (0.78)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-021-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
 - Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
-- Confidence range: PASS (0.90)
+- Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-017-a2-c3
+#### Claim: cal-021-a1-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage talks about Cook's paper but not Karp's paper.
-- Original quotation: PASS — verified manually
+- Evidence relevance: PASS — the passage directly describes the recurrence when the current elements differ
+- Original quotation: PASS — manually verified
 - Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage talks about Cook's 1971 paper not Karp's 1972 paper
-- Confidence range: PASS (0.80)
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — the passage says the longer predecessor sequence is retained not the shorter one
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-021-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
+- Original quotation: PASS —verified manually
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-021-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage support directly
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-021-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage support directly
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-021-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — the passage directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.94)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS

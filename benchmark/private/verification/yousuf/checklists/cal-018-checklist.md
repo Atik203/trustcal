@@ -1,25 +1,22 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 18/12/2026
+**Date:** 17/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
-
-
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-022` |
+| `item_id` | `cal-018` |
 | `stratum` | `math_cs` |
 | `status` | `drafted` |
 | Question present | yes |
-| Options present | yes (4 options) |
+| Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
 | Claims per position | 3 |
-
 
 ## 🧱 Structure
 
@@ -48,139 +45,136 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-022-a0-c1
+#### Claim: cal-018-a0-c1
 
 - Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-022-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly gives the number of pairs among 23 people
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-022-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly gives the average number as approximately 24.61659
-- Original quotation: PASS — manually verified
-- Source locator: PASS — section manually verified.
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-022-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly contradicts the claim
-- Original quotation: PASS — manually verified
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both show that non-negative weights are required
+- Original quotation: PASS — both manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states that 23 people are enough for a probability above 50%, not 183
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-022-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly shows the 6.1% probability for 23 people
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
+- Verdict rationale: PASS — dijkstra algorithm needs non-negative edge weights to guarantee correct results
 - Confidence range: PASS (0.95)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-022-a1-c3
+#### Claim: cal-018-a0-c2
 
 - Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly support the 253-person threshold
-- Original quotation: PASS — manually verified
-- Source locator: PASS —
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
-#### Claim: cal-022-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage directly supports the 2^(l/2) collision bound
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.94)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
-
-#### Claim: cal-022-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS — the passage gives the 64-bit collision attempt count and the birthday-bound formula
-- Original quotation: PASS — manually verified
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — the first passage explains why non-negative edge costs are needed
+- Original quotation: PASS — both manually verified
 - Source locator: PASS
 - Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.95)
+- Verdict rationale: PASS — a negative edge can make an already-finalized distance incorrect
+- Confidence range: PASS (0.90)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
 - Overall review: PASS
 
-#### Claim: cal-022-a2-c3
+#### Claim: cal-018-a0-c3
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: LIMITED — the passage discusses the birthday-bound attempt count but does not address memory usage
-- Original quotation: PASS —verified manually
+- Evidence relevance: LIMITED — the passage mentions uniform cost search but does not compare it with BFS
+- Original quotation: PASS — manually verified
 - Source locator: PASS
 - Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage gives an attempt-count formula but provides no information about memory usage
+- Verdict rationale: PASS — the passage mentions uniform cost search but says nothing about bfs or its speed
 - Confidence range: PASS (0.80)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-018-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both passages show better time bounds for different implementations
+- Original quotation: PASS — both manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — dijkstra's running time can be better than Θ(V(square)) with other priority queues
+- Confidence range: PASS (0.93)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-018-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly explains why linear search leads to Θ(V(square)) time
+- Original quotation: PASS — manually verified
+- Source locator: PASS — manually verified.
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.90)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-018-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — the passage discusses the simplest implementation and dense graphs but not fibonacci heaps or sparse graphs
+- Original quotation: PASS — manually verified in the source.
+- Source locator: PASS — manually verified.
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — the passage discuss about dense graphs  but not fibonacci heaps or sparse-graph optimality
+- Confidence range: PASS (0.78)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-018-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both passages describe dijkstra's use with non-negative edge weights
+- Original quotation: PASS — both manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — both passages describe dijkstra's algorithm for graphs with non-negative edge weights
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-018-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (2)
+- Evidence relevance: PASS — both passages give the running-time bound for heap-based implementations
+- Original quotation: PASS — both quotations manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.93)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS - no issue
+
+#### Claim: cal-018-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.92)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
 - Wording clarity: PASS
@@ -198,12 +192,14 @@
 ## 📝 Problems found
 
 | Claim or item | Problem | Suggested fix |
-| cal-022 (Agent 2 answer) | The answer states that a birthday attack needs about 2^(l-1) evaluations for a 50% collision probability, but Claim cal-022-a2-c1 and its evidence give the correct threshold as 2^(l/2), this creates an inconsistency between the agent's answer and its own evidence. | Review the agent's answer and correct the collision threshold to 2^(l/2), if the answer is intended to describe a 50% collision probability |
-
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
 
 ## 📤 Sign-off
 
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** ______Yousuf______________
+**Verifier signature:** ____________________

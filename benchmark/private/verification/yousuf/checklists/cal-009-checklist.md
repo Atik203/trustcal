@@ -1,23 +1,24 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 13/12/2026
+**Date:** 15/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
 
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | cal-001 |
-| `stratum` | `biomedical` |
+| `item_id` | `cal-009` |
+| `stratum` | `physics_chemistry` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | Agent 0:3 , agent 1: 3 agent 2: 3 |
+| Claims per position | 3 |
+
 
 ## 🧱 Structure
 
@@ -31,6 +32,7 @@
 - [x] Each claim has `claim_id`, `text`, `atomic: true`, `gold_verdict`, `gold_confidence`, `verdict_rationale`, and at least one evidence object.
 - [x] `claim_id` values are unique in the batch.
 - [x] Each evidence object has `passage_id`, `text`, `source`, `locator`, `retrieved_at`, and `license`.
+
 ## 🏷 Content
 
 - [x] Each claim is one small checkable fact.
@@ -45,130 +47,140 @@
 
 ### Claim-by-claim review notes
 
-#### Claim: cal-001-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS
-- Evidence licence: PASS
-- Overall review: Reviewed; no issue.
-
-#### Claim: cal-001-a0-c2
+#### Claim: cal-009-a0-c1
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
 - Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the passage reports no clear mortality benefit in patients receiving no respiratory support.
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.86)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence:  PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence reports lower mortality with dexamethasone in patients receiving invasive mechanical ventilation, contradicting the claim.
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — the passage reports remdesivir usage counts but provides no mortality outcome for those patients.
-- Confidence range: PASS (0.88)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
+- Original quotation: PASS — manually verified
+- Source locator: PASS
 - Gold verdict: PASS (support)
 - Verdict rationale: PASS
 - Confidence range: PASS (0.97)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
-- Overall review: PASS — all listed claim-level checks completed.
+- Wording clarity: PASS
+- Overall review: PASS -no issue
 
-#### Claim: cal-001-a2-c2
-
-- Atomic structure: PASS — confirmed with Atik
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —verified manually
-- Source locator: PASS —verified manually
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS
-- Confidence range: PASS (0.97)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Overall review: PASS
-
-#### Claim: cal-001-a2-c3
+#### Claim: cal-009-a0-c2
 
 - Atomic structure: PASS
 - Evidence count: PASS (1)
-- Evidence relevance: PASS —verified manually
-- Original quotation: PASS — previously verified
-- Source locator: PASS — same previously verified source
-- Gold verdict: PASS (support)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
 - Verdict rationale: PASS
 - Confidence range: PASS (0.96)
 - Retrieved date format: PASS (2026-11-19)
 - Evidence licence: PASS
+- Wording clarity: PASS
 - Overall review: PASS
+
+#### Claim: cal-009-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS
+- Confidence range: PASS (0.94)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-009-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — The evidence says buoyant force acts upward, but the claim says downward
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-009-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly supports the claim
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-009-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — passage discusses steel ships but does not identify the question object material
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — Evidence does not specify the object material
+- Confidence range: PASS (0.90)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-009-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly support the claim
+- Confidence range: PASS (0.98)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-009-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly supports the claim
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
+
+#### Claim: cal-009-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — Evidence directly supports the claim
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS -no issue
 
 ## 📜 Source
 
@@ -192,4 +204,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** _____Yousuf_______________
+**Verifier signature:** ________Yousuf____________

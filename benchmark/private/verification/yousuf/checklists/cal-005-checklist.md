@@ -1,22 +1,25 @@
 # SciClaimBench item verification checklist
 
 **Verifier:** Yousuf Kamal Himel
-**Date:** 17/12/2026
+**Date:** 15/12/2026
 **Batch:** `private/calibration_items.jsonl`, inside the benchmark folder
-**Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md)
+**Guide:** [`MEMBER_GUIDE.md`](../../../../MEMBER_GUIDE.md)
+
+
 
 ## 📂 Item
 
 | Field | Value |
 | --- | --- |
-| `item_id` | `cal-013` |
-| `stratum` | `physics_chemistry` |
+| `item_id` | `cal-005` |
+| `stratum` | `biomedical` |
 | `status` | `drafted` |
 | Question present | yes |
 | Options present | yes |
 | Gold answer present | yes |
 | Number of positions | 3 |
-| Claims per position | 3 |
+| Claims per position | Agent 0: 3, Agent 1: 3, Agent 2: 3 |
+
 ## 🧱 Structure
 
 - [x] `schema_version` is `sciclaim-item-v0.1`.
@@ -30,6 +33,144 @@
 - [x] `claim_id` values are unique in the batch.
 - [x] Each evidence object has `passage_id`, `text`, `source`, `locator`, `retrieved_at`, and `license`.
 
+### Claim-by-claim review notes
+#### Claim: cal-005-a0-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly matches the claim
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly explains that protection was observed without bolus doses,not with bolus doses
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PAss
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a0-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — correctly matches the evidence
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a0-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: LIMITED — reports overall effect but provides no seasonal or winter-specific comparison
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (neutral)
+- Verdict rationale: PASS — correctly explains why the evidence neither establishes nor refutes the seasonal restriction
+- Confidence range: PASS (0.82)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a1-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — same passage manually verified earlier
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — correctly reflects the overall reduction in infection risk
+- Confidence range: PASS (0.97)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a1-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly supports the claim
+- Original quotation: PASS — same passage manually verified earlier
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — correctly reflects the protective effect of daily or weekly vitamin D without bolus doses
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a1-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly compares the two baseline vitamin D groups
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — correctly reflects the stronger protective effect below 25 nmol/L
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a2-c1
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly refuse
+- Original quotation: PASS — verified manually
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly explains why the overall reduction refuses the claim of no effect
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+#### Claim: cal-005-a2-c2
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly support
+- Original quotation: PASS — manually verified
+- Source locator: PASS
+- Gold verdict: PASS (support)
+- Verdict rationale: PASS — correctly reflects the absence of a significant difference in serious adverse events
+- Confidence range: PASS (0.96)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
+#### Claim: cal-005-a2-c3
+
+- Atomic structure: PASS
+- Evidence count: PASS (1)
+- Evidence relevance: PASS — directly refuses
+- Original quotation: PASS
+- Source locator: PASS
+- Gold verdict: PASS (contradict)
+- Verdict rationale: PASS — correctly explains that the effect was not independent of baseline vitamin D status
+- Confidence range: PASS (0.95)
+- Retrieved date format: PASS (2026-11-19)
+- Evidence licence: PASS
+- Wording clarity: PASS
+- Overall review: PASS
+
+
 ## 🏷 Content
 
 - [x] Each claim is one small checkable fact.
@@ -42,144 +183,6 @@
 - [x] Shared topic alone is not support.
 - [x] A compound claim with only one good part is not `support`.
 
-### Claim-by-claim review notes
-
-#### Claim: cal-013-a0-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS —manually verified in the original source
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — the evidence directly support
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a0-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — verified manually
-- Source locator: PASS
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence says horizontal velocity remains equal to its initial value, contradicting the claim that it is zero
-- Confidence range: PASS (0.94)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a0-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — The evidence discusses neglecting air resistance but does not discuss about its effect on projectile range
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — The evidence neither supports nor contradicts the claim about range
-- Confidence range: PASS (0.90)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a1-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS — Section 4.3.
-- Gold verdict: PASS (contradict)
-- Verdict rationale: PASS — the evidence states that vertical acceleration is −g so acceleration is not zero at the apex
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a1-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — The evidence directly support
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS -no issue
-
-#### Claim: cal-013-a1-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: LIMITED — evidence defines projectile motion but does not address the time taken to rise and fall
-- Original quotation: PASS — manually verified
-- Source locator: PASS — Section 4.3.
-- Gold verdict: PASS (neutral)
-- Verdict rationale: PASS — defines projectile motion but provides no information about equal ascent and descent times
-- Confidence range: PASS (0.88)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a2-c1
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS — Section 4.3.
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — the evidence support the claim
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-#### Claim: cal-013-a2-c2
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — The evidence direct support
-- Confidence range: PASS (0.96)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
-
-#### Claim: cal-013-a2-c3
-
-- Atomic structure: PASS
-- Evidence count: PASS (1)
-- Evidence relevance: PASS
-- Original quotation: PASS — Manually verified
-- Source locator: PASS
-- Gold verdict: PASS (support)
-- Verdict rationale: PASS — The evidence support the claim
-- Confidence range: PASS (0.95)
-- Retrieved date format: PASS (2026-11-19)
-- Evidence licence: PASS
-- Wording clarity: PASS
-- Overall review: PASS
-
 ## 📜 Source
 
 - [x] `source.kind` is `original` or `adapted`.
@@ -188,7 +191,6 @@
 - [x] No GPQA, HLE, or MMLU-Pro test text in the item.
 - [x] No SciFact claim or passage text in the item.
 - [x] No PII, private data, or model output in the item.
-
 ## 📝 Problems found
 
 | Claim or item | Problem | Suggested fix |
@@ -202,4 +204,4 @@
 - [x] I checked this item. The problem list is full.
 - [x] I did not edit the source file.
 
-**Verifier signature:** _____Yousuf_______________
+**Verifier signature:** ____________________
