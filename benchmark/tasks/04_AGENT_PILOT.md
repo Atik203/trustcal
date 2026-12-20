@@ -41,8 +41,10 @@ Agents may draft. They never produce a label, a gold verdict, or an adjudication
    - 🟢 Salman (rater 2), 14 Dec 2026: `private/calibration/sheets/rater2_sci_SA.csv` and
      `private/verifier/sheets/rater2_ver_SA.csv` (Atik's mechanically cleaned verifier copy; his labels,
      confidences and notes unchanged). Roughly 10 hours total reported, no per-item effort file.
-   - Prottoy (rater 1), 17 Dec 2026: `private/calibration/sheets/rater1_sci_PR.csv` (Atik's cleaned copy:
-     labels lowercased, 5 `contadict` -> `contradict`, `Column 1` dropped). His verifier sheet is pending.
+   - 🟢 Prottoy (rater 1), 17 and 21 Dec 2026: `private/calibration/sheets/rater1_sci_PR.csv` (Atik's
+     cleaned copy: labels lowercased, 5 `contadict` -> `contradict`, `Column 1` dropped) and
+     `private/verifier/sheets/rater1_ver_PR.csv` (one empty-passage row `vf-150` corrected to
+     `unverifiable`; all other labels unchanged).
    - 🟢 Yousuf (verifier), 18 Dec 2026: all 24 item checklists and `problems_YK.md` filed at
      `private/verification/yousuf/`; 6 problems flagged for Atik to fix and Yousuf to re-check.
    On the verifier sheets the rows carry neutral IDs (`vf-001` … `vf-180`); before you

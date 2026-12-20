@@ -29,7 +29,7 @@ as not finished, with the rows that remain.
 
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
-| Prottoy, rater 1 ⏳ | label both sheets alone — SciClaimBench 🟢 received 17 Dec 2026 (cleaned); **verifier sheet still pending** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | verifier sheet pending |
+| Prottoy, rater 1 🟢 | label both sheets alone — **complete, both sheets received (SciClaimBench 17 Dec, verifier 21 Dec 2026)** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Yousuf, verifier 🟢 | check the 24 drafted items — **complete, 24 checklists + problem list received 18 Dec 2026 (6 problems flagged)** | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | 🟢 Complete |
 | Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
@@ -71,7 +71,10 @@ claim, never one question.
   (Atik's cleaned copy of Prottoy's upload: `Column 1` dropped, labels lowercased, 5 `contadict` typos
   corrected to `contradict`; 216 rows, labels support 113 / contradict 62 / neutral 41; confidence and
   empty notes unchanged)
-- **Verifier audit: still pending** — Prottoy's 180-row verifier sheet (`label` column) is not in yet.
+- Verifier audit: [`private/verifier/sheets/rater1_ver_PR.csv`](private/verifier/sheets/rater1_ver_PR.csv)
+  (received 21 Dec 2026; 180 rows, labels supported 44 / contradicted 45 / unverifiable 91; confidence
+  0.9 or 0.5, notes empty. One label corrected under the codebook rule that empty passages are always
+  `unverifiable`: `vf-150` was `contradicted` and is now `unverifiable`; every other label is unchanged.)
 
 Adjudicators and Atik use those files for the next step. Salman reported roughly 10 hours total across
 both sheets (14 Dec 2026); no per-sheet split or per-item effort file was recorded, so his hours are

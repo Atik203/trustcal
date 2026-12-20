@@ -1,7 +1,7 @@
 # SciClaimBench 180-freeze + 300-target production plan
 
 **Gate:** Phase N3 (roadmap §4). **Owner:** Atik (P3) + annotators.
-**Status (14 Dec 2026): rater 2 (Salman) has submitted both calibration and verifier sheets; rater 1 labelling, adjudication and defect review are still pending.**
+**Status (21 Dec 2026): both raters (Salman and Prottoy) have submitted both calibration and verifier sheets; the verifier (Yousuf) has checked all 24 items and flagged six problems. Adjudication and defect review are still pending.**
 All 180 freeze drafts and 300 full-target drafts are machine-drafted originals
 with `status=drafted`. No κ, defect rate, or calibration result exists yet.
 
