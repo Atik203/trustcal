@@ -2,11 +2,12 @@
 
 ## What you are doing
 
-> **Status.** 🟢 Salman (rater 2) is complete — both sheets received 14 Dec 2026, filed in this folder
-> (`private/calibration/sheets/rater2_sci_SA.csv`, `private/verifier/sheets/rater2_ver_SA.csv`); do not
-> open them. Prottoy (rater 1) has submitted his SciClaimBench sheet only (17 Dec 2026, filed as
-> `private/calibration/sheets/rater1_sci_PR.csv`, cleaned: lowercase labels, 5 `contadict` typos fixed,
-> `Column 1` dropped); his 180-row verifier sheet is still outstanding. Neither reported an effort file yet.
+> **Status.** 🟢 Both raters are complete. Salman (rater 2) filed both sheets 14 Dec 2026
+> (`private/calibration/sheets/rater2_sci_SA.csv`, `private/verifier/sheets/rater2_ver_SA.csv`). Prottoy
+> (rater 1) filed his SciClaimBench sheet 17 Dec 2026 (`private/calibration/sheets/rater1_sci_PR.csv`,
+> cleaned: lowercase labels, 5 `contadict` typos fixed, `Column 1` dropped) and his verifier sheet
+> 21 Dec 2026 (`private/verifier/sheets/rater1_ver_PR.csv`; one empty-passage row corrected to
+> `unverifiable`). Do not open the other rater's sheets. Neither reported an effort file yet.
 
 You get two spreadsheet sheets. Each row is one scientific claim plus the passages retrieved for it. You
 read both and type one label saying whether the passages back the claim. You do this alone, and so does

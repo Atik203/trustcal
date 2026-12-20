@@ -93,7 +93,7 @@ makes the number look good and mean nothing.
 ## 6. Getting the file back
 
 1. Save as CSV, UTF-8, one file per sheet: `rater1_sci_PR.csv` and `rater1_ver_PR.csv` (Prottoy),
-   `rater2_sci_SA.csv` and `rater2_ver_SA.csv` (Salman), plus `effort_PR.csv` or `effort_SA.csv`. 🟢 Salman has already submitted both sheets (14 Dec 2026, filed under `private/calibration/sheets/` and `private/verifier/sheets/`); no effort file was collected from him - if his hours are needed, ask for one total per sheet.
+   `rater2_sci_SA.csv` and `rater2_ver_SA.csv` (Salman), plus `effort_PR.csv` or `effort_SA.csv`. 🟢 Both raters have now submitted all four sheets: Salman on 14 Dec 2026 and Prottoy on 17 and 21 Dec 2026, filed under `private/calibration/sheets/` and `private/verifier/sheets/`. No effort files were collected; if hours are needed, ask each rater for one total per sheet.
 2. Check the row count: 216 on SciClaimBench, 180 on the verifier sheet.
 3. Fill the submission checklist in [`templates/annotation_submission_checklist.md`](templates/annotation_submission_checklist.md).
 4. Send the CSV and the checklist to Atik directly — WhatsApp file or a Drive link — and post the filename

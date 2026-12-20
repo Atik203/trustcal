@@ -44,17 +44,16 @@ belong to the rater round and were exported empty on purpose.
 
 ## Steps
 
-> **Rater status.** 🟢 Salman (rater 2) is complete — copy his labels from
-> [`rater2_sci_SA.csv`](../private/calibration/sheets/rater2_sci_SA.csv) (SciClaimBench) and
-> [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv) (verifier).
-> Prottoy (rater 1) has filed his SciClaimBench sheet
-> (`private/calibration/sheets/rater1_sci_PR.csv`); his 180-row verifier sheet is still pending.
-> So SciClaimBench rows can be checked against both raters now, but the verifier book stays
-> blocked until Prottoy's second sheet is in.
+> **Rater status.** 🟢 Both raters are complete. Salman (rater 2):
+> [`rater2_sci_SA.csv`](../private/calibration/sheets/rater2_sci_SA.csv) and
+> [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv). Prottoy (rater 1):
+> [`rater1_sci_PR.csv`](../private/calibration/sheets/rater1_sci_PR.csv) and
+> [`rater1_ver_PR.csv`](../private/verifier/sheets/rater1_ver_PR.csv) (one empty-passage row corrected
+> to `unverifiable`). Both books can start. Atik is still resolving six flagged item problems, so do
+> not treat a row as frozen until he says the item set is final.
 
-1. **Wait for both rater sheets.** Start only when both are in Atik's hands — Salman's are already filed
-   here; Prottoy's arrive as `rater1_sci_PR.csv` and `rater1_ver_PR.csv`. Work from the copies Atik gives
-   you. Do not ask the raters about individual rows.
+1. **Both rater sheets are in.** Salman's and Prottoy's four sheets are filed here; work from the copies
+   Atik gives you. Do not ask the raters about individual rows.
 2. **Copy the two labels** into the columns above. Where they match, write `yes` in `agreement` and copy
    the agreed label into the final-label column unchanged. Agreement rows are not yours to improve.
 3. **Decide each disagreement** from the claim and its passages only, in this order: contradiction first
@@ -76,7 +75,8 @@ belong to the rater round and were exported empty on purpose.
    Atik. He runs the score last; you never score your own adjudication.
 
 Time: Rakib about 8–11 h (216 book plus verifier defect cross-check); Limu about 5–7 h (180 book plus
-calibration defect cross-check). Due Wed 16 Dec 2026 — but the clock starts only when Prottoy's sheets are in.
+calibration defect cross-check). Due Wed 16 Dec 2026 — both rater sheets are now in (21 Dec 2026), so the
+clock starts now.
 
 ## Never
 
