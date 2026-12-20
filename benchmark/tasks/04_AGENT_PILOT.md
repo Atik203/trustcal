@@ -68,7 +68,8 @@ Agents may draft. They never produce a label, a gold verdict, or an adjudication
    Post the JSON and the exit code verbatim: `0` pass, `2` a gate failed, `1` an input is still incomplete.
    A failed gate is a finding.
 
-Time: 1–2 h per batch cycle, plus the waiting. Due Fri 18 Dec 2026.
+Time: 1–2 h per batch cycle, plus the waiting. Start after adjudication; the 18 Dec date slipped when the
+late rater sheets arrived.
 
 ## Never
 

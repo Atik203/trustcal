@@ -75,8 +75,8 @@ belong to the rater round and were exported empty on purpose.
    Atik. He runs the score last; you never score your own adjudication.
 
 Time: Rakib about 8–11 h (216 book plus verifier defect cross-check); Limu about 5–7 h (180 book plus
-calibration defect cross-check). Due Wed 16 Dec 2026 — both rater sheets are now in (21 Dec 2026), so the
-clock starts now.
+calibration defect cross-check). Both rater sheets arrived by 21 Dec 2026, so the 16 Dec due date slipped;
+start now, and wait for Atik's all-clear on the six item problems before treating any row as final.
 
 ## Never
 
