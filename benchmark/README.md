@@ -24,16 +24,16 @@ You are that test. Nothing in the benchmark moves until your labels exist.
 
 ## 2. Find your name
 
-**Four weeks: 25 Nov – 22 Dec 2026.** There is no fifth week. What is not finished by 18 Dec is reported
-as not finished, with the rows that remain.
+**Four weeks: 25 Nov – 22 Dec 2026.** There is no fifth week. What was open on 18 Dec was reported with
+the rows that remained; late sheets were accepted and dated (Prottoy's verifier sheet, 21 Dec).
 
 | Name | Your job | Volume | Open this | Due |
 | --- | --- | --- | --- | --- |
 | Prottoy, rater 1 🟢 | label both sheets alone — **complete, both sheets received (SciClaimBench 17 Dec, verifier 21 Dec 2026)** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Yousuf, verifier 🟢 | check the 24 drafted items — **complete, 24 checklists + problem list received 18 Dec 2026 (6 problems flagged)** | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | 🟢 Complete |
-| Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | Wed 16 Dec 2026 |
-| Atik, benchmark owner ⏳ | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | Fri 18 Dec 2026 |
+| Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | after Atik's all-clear |
+| Atik, benchmark owner ⏳ | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | after adjudication |
 
 Legend: 🟢 complete · ⏳ pending.
 

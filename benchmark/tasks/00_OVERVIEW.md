@@ -19,8 +19,8 @@ replaces the 180 when effort or defects fail. The 600 and 800 rungs are not buil
 | --- | --- | --- |
 | [01_RATER.md](01_RATER.md) | Prottoy (rater 1), Salman (rater 2) — 216 + 180 rows each 🟢 | Fri 11 Dec 2026 |
 | [03_AUTHOR.md](03_AUTHOR.md) | Yousuf — verify the 24 drafts, 12–16 h 🟢 | Fri 4 Dec 2026 |
-| [02_ADJUDICATOR.md](02_ADJUDICATOR.md) | Rakib + Limu — disagreements and defect review | Wed 16 Dec 2026 |
-| [04_AGENT_PILOT.md](04_AGENT_PILOT.md) | Atik — sheets, validator, score, last | Fri 18 Dec 2026 |
+| [02_ADJUDICATOR.md](02_ADJUDICATOR.md) | Rakib + Limu — disagreements and defect review | after Atik's all-clear |
+| [04_AGENT_PILOT.md](04_AGENT_PILOT.md) | Atik — sheets, validator, score, last | after adjudication |
 
 Legend: 🟢 complete · ⏳ pending. 🟢 Salman (rater 2), Prottoy (rater 1) and Yousuf (verifier) are complete; adjudicators are next.
 
