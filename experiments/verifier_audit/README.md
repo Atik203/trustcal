@@ -4,9 +4,13 @@
 
 **Gate:** Phase N4 (roadmap §5), harness `trustcal/scripts/verifier_audit.py` (retired P0 slices; see `experiments/p0/README.md`).
 **Owner:** P6 + annotators.
-**Status (9 Nov 2026): 180 real pairs generated; 0 human labels. BLOCKED on two
-annotators and one adjudicator.** This is not a completed audit and no κ or
-balanced-accuracy result exists.
+**Status (26 Dec 2026): annotated and scored.** 180 real pairs generated; both rater sheets and
+Limu's adjudication book are filed under [`benchmark/private/verifier/sheets/`](../../benchmark/private/verifier/sheets/)
+(`rater1_ver_PR.csv`, `rater2_ver_SA.csv`, `adjudication_ver_LM.csv`; 179 resolved pairs plus
+`vf-109` unresolved). Official score on the 179 resolved pairs: inter-rater κ **0.8204**
+(158/179 agree; target ≥ 0.60 passes); pipeline verifier balanced accuracy **0.4107**
+(accuracy 0.5161, coverage 0.3464; target ≥ 0.75) — **target not met, scorer exit 2**, recorded as a
+finding under the protocol. The annotation is complete; the verifier target is a finding, not a pass.
 
 The 20-pair synthetic fixture in `trustcal/experiments/verifier-audit/` is a
 harness smoke test, not this audit. It stays where it is; do not pool it with the
@@ -34,8 +38,8 @@ reported with the headline numbers.
 | --- | ---: | --- |
 | Real SciFact dev claim–passage pairs | **180** | generated from the public SciFact dev split; 60 supported, 60 contradicted, 60 unverifiable |
 | Placeholder pairs | **0** | none; no claim or passage was invented |
-| Human rater labels | **0** | the blind sheets are blank |
-| Human adjudicated labels | **0** | `human_label` is blank |
+| Human rater labels | **360** | two filed blind sheets, 180 rows each (Prottoy, Salman); filed under `benchmark/private/verifier/sheets/` |
+| Human adjudicated labels | **180** | 179 resolved + 1 unresolved (`vf-109`); filed in `benchmark/private/verifier/sheets/adjudication_ver_LM.csv` |
 | Verifier labels | **180** | computed offline with `LexicalVerifier` (CPU) |
 
 The 60 unverifiable pairs are 20 empty-passage negatives plus 40
@@ -187,6 +191,13 @@ Exit codes from `verifier_audit.py score`: `0` target met, `2` below target,
 `1` usage/data error (including blank sheets). A blank sheet is a blocked audit,
 never a pass.
 
+**Scored result (26 Dec 2026, resolved n = 179; `vf-109` unresolved excluded):** inter-rater
+agreement 158/179, κ **0.8204** (≥ 0.60 target passes); pipeline verifier coverage 0.3464,
+accuracy 0.5161, balanced accuracy **0.4107** (target 0.75) — **exit 2, target not met**, recorded as
+a finding. Per protocol, swap the lexical verifier for NLI or an LLM judge and re-audit before any
+trust-arm claim. Confusion (human × predicted): supported 15/9/24, contradicted 11/17/23,
+unverifiable 3/7/70 (labels ordered supported / contradicted / unverifiable).
+
 ## 8. Current files and what is safe to commit
 
 | Path | Contents | Commit? |
@@ -195,7 +206,7 @@ never a pass.
 | `build_audit.py` | SciFact/B8 seed builder, assembler, status | yes |
 | `audit_sheet.template.csv` | Header-only master-sheet schema | yes |
 | `seed_manifest.json` | Pair IDs and counts only; no claim or passage text | yes |
-| `status.json` | Counts and blocked reasons only | yes |
+| `status.json` | Counts and score summary only | yes |
 | `private/scifact/` | Downloaded SciFact corpus, 180 real pairs, verifier labels, blank sheets, source gold | **no — gitignored** |
 | `private/b8/` | Pipeline claim–passage pairs; may contain gated item text | **no — gitignored** |
 
@@ -210,30 +221,27 @@ outside `experiments/verifier_audit/private/`.
 # Regenerate the real 180-pair seed (network only for the first download).
 python experiments/verifier_audit/build_audit.py scifact --download
 
-# Show the current count; blocked means human_label is still empty.
-python experiments/verifier_audit/build_audit.py status \
-  --dir experiments/verifier_audit/private/scifact
-
 # After a retrieval run, build the pipeline-pair branch instead of / alongside SciFact.
 python experiments/verifier_audit/build_audit.py extract \
   --records trustcal/results/B8/gpqa/seed1/records.jsonl
-
-# Prove the schema loads and the gate is blocked, not passed.
-python trustcal/scripts/verifier_audit.py score \
-  --rater1 experiments/verifier_audit/private/scifact/sheets/rater1.csv \
-  --rater2 experiments/verifier_audit/private/scifact/sheets/rater2.csv \
-  --gold experiments/verifier_audit/private/scifact/pairs.jsonl
-# expected now: exit 1, "180 unlabelled rows"
 ```
 
-## 10. Blockers
+The private `audit_sheet.csv` remains the original blank seed, so `build_audit.py status` on that
+directory still reports 0 labels; the filed rater and adjudication sheets live under
+`benchmark/private/verifier/sheets/`, and `status.json` records the completed counts and score.
+Scoring joined on original `pair_id` through `benchmark_pair_map.csv`; the 179 resolved pairs gave the
+result recorded above (κ 0.8204, balanced accuracy 0.4107, exit 2).
 
-- Two human annotators for 180 pairs, plus adjudication time. The agent did not
-  label the audit and must not be treated as an annotator.
-- The adjudicator must fill `human_label`; `assemble` refuses blank labels and
-  excludes `unresolved` rows explicitly.
-- A B8 retrieval run is needed for the pipeline-pair branch. The SciFact branch
-  is complete without it and is the current seed.
+## 10. Blockers and findings
+
+- Human annotation and adjudication are complete (filed under `benchmark/private/verifier/sheets/`;
+  see [`benchmark/README.md`](../../benchmark/README.md)).
+- **Finding:** verifier balanced accuracy is 0.4107 against the 0.75 target (exit 2). Swap the lexical
+  verifier for NLI or an LLM judge and re-audit before any trust-arm claim. Inter-rater κ is 0.8204
+  and passes.
+- One row (`vf-109`) is unresolved (1/180 = 0.56%, within the 5% limit) and is excluded from accuracy.
+- A B8 retrieval run is still needed for the pipeline-pair branch. The SciFact branch is complete
+  without it and is the current seed.
 - SciFact is CC BY-NC 2.0. The generated pairs are internal only; the paper must
   report the source, licence, and sampling seed, and must not redistribute the
   text.

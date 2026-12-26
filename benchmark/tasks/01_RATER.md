@@ -7,7 +7,9 @@
 > (rater 1) filed his SciClaimBench sheet 17 Dec 2026 (`private/calibration/sheets/rater1_sci_PR.csv`,
 > cleaned: lowercase labels, 5 `contadict` typos fixed, `Column 1` dropped) and his verifier sheet
 > 21 Dec 2026 (`private/verifier/sheets/rater1_ver_PR.csv`; one empty-passage row corrected to
-> `unverifiable`). Do not open the other rater's sheets. Neither reported an effort file yet.
+> `unverifiable`). Do not open the other rater's sheets. Salman reported ~10 hours total across both
+> sheets; Prottoy did not report hours; no per-item effort files were collected. Calibration gate:
+> κ 0.7868, defect 0.0509, unresolved 0.0, `h_attempt` unmeasured; exit 0 (hub [`README.md`](../README.md) §6).
 
 You get two spreadsheet sheets. Each row is one scientific claim plus the passages retrieved for it. You
 read both and type one label saying whether the passages back the claim. You do this alone, and so does
@@ -76,10 +78,10 @@ Due dates: verifier sheet Fri 4 Dec 2026, SciClaimBench sheet Fri 11 Dec 2026.
 
 ## Done when
 
-- [ ] Every row has a label from the exact allowed strings, plus a confidence; hard rows have notes.
-- [ ] No blanks, no added or removed columns, header untouched.
-- [ ] Effort lines logged for every item and every verifier pair.
-- [ ] One file per sheet plus the finished checklist sent to Atik; filenames and row counts posted.
+- [x] Every row has a label from the exact allowed strings, plus a confidence; hard rows have notes.
+- [x] No blanks, no added or removed columns, header untouched.
+- [ ] Effort lines logged for every item and every verifier pair — no per-item effort files were collected (Salman reported ~10 h total; Prottoy did not report).
+- [x] One file per sheet plus the finished checklist sent to Atik; filenames and row counts posted.
 
 ## Ask
 

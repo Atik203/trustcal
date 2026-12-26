@@ -1,9 +1,15 @@
 # SciClaimBench 180-freeze + 300-target production plan
 
 **Gate:** Phase N3 (roadmap §4). **Owner:** Atik (P3) + annotators.
-**Status (21 Dec 2026): both raters (Salman and Prottoy) have submitted both calibration and verifier sheets; the verifier (Yousuf) has checked all 24 items and flagged six problems. Adjudication and defect review are still pending.**
-All 180 freeze drafts and 300 full-target drafts are machine-drafted originals
-with `status=drafted`. No κ, defect rate, or calibration result exists yet.
+**Status (26 Dec 2026): complete — both raters' sheets filed, both adjudication books filed, and the
+gate scored.** Calibration: `validate_items.py score` exited 0 with κ 0.7868, defect rate 0.0509 and
+unresolved rate 0.0; `H_attempt` is unmeasured (`null`) because no per-item effort logs were collected
+(Salman reported ~10 h total; others not reported). Verifier audit (separate): inter-rater κ 0.8204
+(158/179 resolved pairs) passes, pipeline balanced accuracy 0.4107 fails the 0.75 target (exit 2) and
+is recorded as a finding. Filed names: `rater1_sci_PR.csv`, `rater2_sci_SA.csv`,
+`rater1_ver_PR.csv`, `rater2_ver_SA.csv`, `adjudication_sci_RK.csv`, `adjudication_ver_LM.csv`.
+All 180 freeze drafts and 300 full-target drafts are machine-drafted originals with `status=drafted`;
+the six Yousuf-flagged corrections are applied to their inherited 24 copies.
 
 ## 1. Stage gates
 
@@ -18,20 +24,25 @@ The 120 is a **cut, not a rung**: it replaces the 180 when effort or defect
 fails, it never runs alongside it. The 600/800 rungs from README §7 remain
 explicit no-go markers.
 
+**S0 outcome (26 Dec 2026):** κ, defect and unresolved pass; `H_attempt` is
+unmeasured because no per-item effort logs were collected. The 24-item
+calibration record is frozen as scored; see [`README.md`](README.md) §6. The
+180-item freeze is not started: it does not start while `H_attempt` is
+unmeasured unless the effort requirement is formally waived.
+
 ## 2. Exit criteria: exact score commands
 
 Run from the repository root:
 
 ```bash
-# S0 — 24-item calibration gate
+# S0 — 24-item calibration gate (completed 26 Dec 2026; --effort omitted, no effort logs)
 python benchmark/validate_items.py score \
-  --rater1 benchmark/private/calibration/sheets/rater1.csv \
-  --rater2 benchmark/private/calibration/sheets/rater2.csv \
-  --adjudication benchmark/private/calibration/sheets/adjudication.csv \
-  --effort benchmark/private/calibration/sheets/effort.csv \
+  --rater1 benchmark/private/calibration/sheets/rater1_sci_PR.csv \
+  --rater2 benchmark/private/calibration/sheets/rater2_sci_SA.csv \
+  --adjudication benchmark/private/calibration/sheets/adjudication_sci_RK.csv \
   --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05
 
-# S2 — 180-item freeze gate
+# S2 — 180-item freeze gate (not started; generate sheets with `validate_items.py sheets` first)
 python benchmark/validate_items.py score \
   --rater1 benchmark/private/freeze180/sheets/rater1.csv \
   --rater2 benchmark/private/freeze180/sheets/rater2.csv \
@@ -39,7 +50,7 @@ python benchmark/validate_items.py score \
   --effort benchmark/private/freeze180/sheets/effort.csv \
   --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05
 
-# S3 — 300-item full-target gate (same thresholds, full300 sheets)
+# S3 — 300-item full-target gate (not started; same thresholds, full300 sheets)
 python benchmark/validate_items.py score \
   --rater1 benchmark/private/full300/sheets/rater1.csv \
   --rater2 benchmark/private/full300/sheets/rater2.csv \
@@ -50,7 +61,12 @@ python benchmark/validate_items.py score \
 
 `score` exits `0` only when every supplied gate passes, `2` when any gate
 fails, `1` on incomplete input. Empty sheets exit `1` (blocked) — an empty
-sheet is never a pass. Structural pre-checks:
+sheet is never a pass. S0 was scored without `--effort` because no per-item
+effort logs exist: exit 0, κ 0.7868, defect 0.0509, unresolved 0.0,
+`h_attempt: null` (effort gate unmeasured; Salman reported ~10 h total,
+Prottoy/Rakib/Limu not reported). The verifier audit scored separately on the
+179 resolved pairs: inter-rater κ 0.8204, balanced accuracy 0.4107 vs the 0.75
+target (exit 2) — recorded as a finding. Structural pre-checks:
 
 ```bash
 python benchmark/validate_items.py check \
@@ -85,12 +101,14 @@ Unresolved > 0.05 → treat like a κ failure: fix sheets/codebook, fresh batch
 
 ```text
 benchmark/
-  draft_items.py            generator (this production system; committed)
+  draft_items.py            original 2026-11-21 generator (archived provenance; do not rerun over the corrected batches)
   FULLBENCH_PLAN.md         this file (committed)
   validate_items.py         validator / sheet builder / gate scorer (committed)
-  private/                  blank sheets and drafted batches; filled sheets stay out of git
-    calibration_items.jsonl 24-item calibration batch (8/8/8), one object per line
-    calibration/sheets/     S0 blind sheets (rater1/rater2/adjudication/effort/manifest)
+  private/                  blank templates, filed member sheets, and drafted batches
+    calibration_items.jsonl 24-item calibration batch (8/8/8), one object per line (frozen as scored)
+    calibration/sheets/     S0 blind templates + filed rater sheets + adjudication_sci_RK.csv + manifest
+    verifier/sheets/        verifier blind templates + filed rater sheets + adjudication_ver_LM.csv
+    verification/yousuf/    24 checklists, problems_YK.md, RESOLUTION.md
     freeze180/
       items.jsonl           180-item freeze batch, one object per line (validator input)
       MANIFEST.json         batch provenance (generator, model, date, method, ID ranges)
@@ -154,4 +172,7 @@ system does not set it:
 3. **Label the blind sheets** (both raters), **adjudicate** disagreements,
    run the **defect review**, and log **effort** — the gate needs all four.
 4. Decide S1 vs S2 after S0 scores; run the licence review before any freeze.
-5. Draft items and blank calibration sheets are committed so members start from a clone; filled sheets (rater1_*.csv, rater2_*.csv, effort_*.csv) and session manifests stay gitignored and local.
+5. Draft items and blank calibration sheets are committed so members start from a clone; the
+   received member sheets are filed under `benchmark/private/` by Atik (members never commit their own).
+   The verifier-audit answer key and pair map stay gitignored under
+   `experiments/verifier_audit/private/`.

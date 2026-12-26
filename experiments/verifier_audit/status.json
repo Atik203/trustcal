@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-11-09",
+  "snapshot": "2026-12-26",
   "gate": "Phase N4 verifier audit",
   "source": "scifact_dev",
   "source_archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
@@ -18,22 +18,38 @@
     "contradicted": 33,
     "unverifiable": 118
   },
-  "human_labels": 0,
-  "rater1_labels": 0,
-  "rater2_labels": 0,
-  "note": "Verifier label counts are diagnostic only; no human audit has run.",
-  "blocked": true,
-  "blocked_on": [
-    "two human annotators have not labelled the 180 blind pairs",
-    "an adjudicator has not filled human_label",
-    "the pipeline-pair branch needs a B8 retrieval run; the B7 smoke has no verdicts"
-  ],
+  "human_labels": 180,
+  "rater1_labels": 180,
+  "rater2_labels": 180,
+  "note": "Human annotation and adjudication complete 26 Dec 2026. Inter-rater agreement 158/179 resolved pairs, kappa 0.8204 (>=0.60 pass). Pipeline verifier coverage 0.3464, accuracy 0.5161, balanced accuracy 0.4107 (<0.75 target; scorer exit 2) - recorded as a finding, not a pass.",
+  "blocked": false,
+  "blocked_on": [],
   "files": {
     "protocol": "experiments/verifier_audit/README.md",
     "builder": "experiments/verifier_audit/build_audit.py",
     "private_seed": "experiments/verifier_audit/private/scifact/",
-    "blind_sheets": "experiments/verifier_audit/private/scifact/sheets/rater1.csv, rater2.csv",
-    "master_sheet": "experiments/verifier_audit/private/scifact/audit_sheet.csv"
+    "master_sheet_blank_seed": "experiments/verifier_audit/private/scifact/audit_sheet.csv",
+    "pair_map_private": "experiments/verifier_audit/private/scifact/benchmark_pair_map.csv",
+    "rater1": "benchmark/private/verifier/sheets/rater1_ver_PR.csv",
+    "rater2": "benchmark/private/verifier/sheets/rater2_ver_SA.csv",
+    "adjudication": "benchmark/private/verifier/sheets/adjudication_ver_LM.csv"
   },
-  "next_command": "python experiments/verifier_audit/build_audit.py status --dir experiments/verifier_audit/private/scifact"
+  "next_command": "python trustcal/scripts/verifier_audit.py score --rater1 <mapped rater1> --rater2 <mapped rater2> --gold <pairs_human.jsonl> --pred <verifier_predictions.csv>  # completed 26 Dec 2026: exit 2, balanced accuracy 0.4107 < 0.75",
+  "resolved_pairs": 179,
+  "unresolved_rows": 1,
+  "human_label_counts": {
+    "unverifiable": 80,
+    "supported": 48,
+    "contradicted": 51,
+    "unresolved": 1
+  },
+  "open_findings": [
+    "Verifier balanced accuracy 0.4107 is below the 0.75 target (exit 2); swap the lexical verifier for NLI or an LLM judge and re-audit before any trust-arm claim.",
+    "Pipeline-pair branch still needs a B8 retrieval run; the B7 smoke has no verdicts."
+  ],
+  "filed_sheets": {
+    "rater1": "benchmark/private/verifier/sheets/rater1_ver_PR.csv",
+    "rater2": "benchmark/private/verifier/sheets/rater2_ver_SA.csv",
+    "adjudication": "benchmark/private/verifier/sheets/adjudication_ver_LM.csv"
+  }
 }
