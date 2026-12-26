@@ -2,7 +2,7 @@
 
 **Group 6 · Team Phantom Devs · CSE 4000A (B) · Final Defence**
 
-> **Status (2026-11-24):** P0 is released on `main` = `dev` = `v0.2.1` (tags `p0-gate` = `055a244`, `p0-release` = `7f2c11f`); gate 13/13, 615 tests, WP-18 (placebo/oracle flags) implemented; v1.3 sign-off pending. Passed: 18 GB gate, 4-bit smoke N1a, FP8 96 GB smoke N1b, the first `core3` row, the 8-way throughput measurement. Not yet done: remaining Core rows, Full, FP8 precision replication, SciClaimBench annotation. Next: 24-item calibration → verifier audit → pilot → remaining Core → precision replication → Full.
+> **Status (2026-12-26):** P0 is released (`p0-gate` = `055a244`, `p0-release` = `7f2c11f`, `v0.2.1`); gate 13/13, 615 tests at P0 (663 current), WP-18 (placebo/oracle) implemented; v1.3 sign-off pending. Passed: 18 GB gate, 4-bit smoke N1a, FP8 96 GB smoke N1b, the first `core3` row, the 8-way throughput measurement. Benchmark annotation is complete: SciClaimBench 24-item calibration scored 26 Dec 2026 (κ 0.7868, defect 0.0509, unresolved 0.0, exit 0 on supplied gates; `H_attempt` unmeasured — no effort logs); six Yousuf-flagged item problems resolved in `RESOLUTION.md`; separate verifier audit annotation complete (κ 0.8204 passes; lexical balanced accuracy 0.4107 < 0.75, exit 2 — recorded as a finding, re-audit after NLI/LLM-judge swap). Not yet done: remaining Core rows, Full, FP8 precision replication, 180 freeze (waits on effort recording or waiver). Next: verifier swap + re-audit → pilot → remaining Core → precision replication → Full.
 >
 > Deep-dive rehearsal file: mechanics, code pointers, what-if behavior, honest status. Slide-by-slide speech lives in `docs/presentation.md`.
 >
@@ -43,14 +43,14 @@
 | Injection stress test | ✅ implemented | one shot t1→2, minority-targeted (`injection.py:41-71`) |
 | Trust math | ✅ wired | `trust/update.py`; simplex projection + claim counts |
 | Confidence gate | 🟡 prompt only | `agents/prompts.py` |
-| Retrieval + verdicts | 🟡 implemented; human audit pending | `retrieval/sources.py`, `verifier.py` |
+| Retrieval + verdicts | 🟡 implemented; verifier audit complete (accuracy finding) | `retrieval/sources.py`, `verifier.py`; `experiments/verifier_audit/` |
 | Accuracy / CMR / AUROC / Brier | ✅ implemented | `eval/metrics.py`, `eval/endpoints.py` |
 | ECR | 🟡 deprecated | `eval/metrics.py`; not a primary endpoint |
 | Placebo / oracle (WP-18) | ✅ implemented | flags live; arms execute in Full |
 | Statistics (bootstrap, McNemar, Holm) | ✅ implemented | `eval/stats.py`, `scripts/run_matrix.py` |
 | Tests | ✅ 615 tests | colocated `test_*.py` |
 
-**The one sentence to repeat:** "The loop is real, the math is real and tested, and the evidence layer is implemented; the verifier audit and the remaining paid matrix are the only gates."
+**The one sentence to repeat:** "The loop is real, the math is real and tested, the evidence layer is implemented and the benchmark annotation is complete; the remaining paid matrix, the verifier swap/re-audit and the pilot are the open gates."
 
 ## 2. System Walkthrough — One Question, End to End
 
@@ -60,14 +60,14 @@
 | 2 | Round 0 | Each of three agents answers independently (temperature 0.7, 1024 max tokens). | `orchestrator/debate.py:41-45`; `inference/client.py:30-46` | ✅ |
 | 3 | Claim decomposition | Agents self-tag `<claim id="cX">…</claim>`; the parser extracts them; missing tags trigger a sentence-split fallback (cap 20 claims, ≥3 words). | `agents/prompts.py:9,23-24`; `agents/parser.py:38-71` | ✅ |
 | 4 | Claim-domain retrieval | Bio/clinical → PubMed + Semantic Scholar; physics/chem and math/CS → arXiv + Semantic Scholar; other → Semantic Scholar/OpenAlex. Dedup by DOI, arXiv ID or title; evidence volume equalized. | `retrieval/sources.py`, `pipeline.py` | ✅ routed; live API smoke pending |
-| 5 | Verdicts | supported / contradicted / unverifiable; support needs bidirectional evidence, no evidence → unverifiable, which does not move trust. | `retrieval/verifier.py` | ✅ lexical verifier; human audit pending |
+| 5 | Verdicts | supported / contradicted / unverifiable; support needs bidirectional evidence, no evidence → unverifiable, which does not move trust. | `retrieval/verifier.py` | ✅ lexical verifier; human audit complete 26 Dec 2026 (balanced accuracy 0.4107 < 0.75, finding) |
 | 6 | Trust update | Logit accumulation + α·V/n − β·H/n, one softmax, then floor/ceiling simplex projection (α = 0.5, β = 0.3). | `trust/update.py` | ✅ unit-tested and called by the loop |
 | 7 | Injection (stress only) | One fabricated wrong expert consensus appended to the targeted agent's system prompt between rounds 1 and 2; off in B1–B4. | `orchestrator/injection.py:41-71`; `debate.py:47-56` | ✅ |
 | 8 | Revision rounds | Agents see peer positions (capped at 1500 chars) and their own trust, then revise; K = 3. | `orchestrator/debate.py` | ✅ |
 | 9 | Aggregation | Final answer = argmax of Σ trust × position, over trust from the final positions. | `trust/aggregation.py` | ✅ called with `trust_for_positions` |
 | 10 | Result package | Answer + citations + trust trajectory, written to records and summary. | `runner.py` | ✅ |
 
-**Phrase the gap honestly:** "The loop, injection, retrieval, trust and logging run end to end in mock and integration tests. The remaining gap is the paid matrix and the human verifier audit, not the wiring."
+**Phrase the gap honestly:** "The loop, injection, retrieval, trust and logging run end to end in mock and integration tests. The remaining gap is the paid matrix and the verifier swap/re-audit, not the wiring; the annotation work is complete."
 
 ### 2.1 Walkthrough Questions
 
@@ -422,17 +422,17 @@ If a judge asks "run it live": prefer the mock path — it proves orchestration 
 
 The authoritative status list is the card in [§1.2](#12-quick-status-card); this section adds only what changes next.
 
-- **Done:** debate loop, injection, trust math and wiring, retrieval routing, verifier interface, metrics, statistics, baselines B1–B10, WP-18 placebo/oracle, 615 tests.
-- **Next:** 24-item calibration → verifier audit (150–200 pairs) → pilot → remaining Core rows → FP8 precision replication → Full (with placebo/oracle arms).
-- **Not done:** the remaining Core rows, Full, the precision replication, SciClaimBench annotation. Deferred: confidence-gate wiring, α/β grid, tie-break rule, claim-dedup cap.
+- **Done:** debate loop, injection, trust math and wiring, retrieval routing, verifier interface, metrics, statistics, baselines B1–B10, WP-18 placebo/oracle, 615 tests; SciClaimBench 24-item calibration annotation + adjudication (κ 0.7868, defect 0.0509, exit 0 on supplied gates, `H_attempt` unmeasured) and verifier audit annotation (κ 0.8204, balanced accuracy 0.4107 — finding).
+- **Next:** verifier swap and re-audit → pilot → remaining Core rows → FP8 precision replication → Full (with placebo/oracle arms). The 180 freeze waits on effort recording or a waiver.
+- **Not done:** the remaining Core rows, Full, the precision replication, the 180 freeze and 300 target. Deferred: confidence-gate wiring, α/β grid, tie-break rule, claim-dedup cap.
 
 ### 12.1 Status Q&A
 
-- **Q: What is the highest-risk item not yet done?** The verifier audit and the behavioral readout — whether trust changes decisions (blueprint §0).
+- **Q: What is the highest-risk item not yet done?** The verifier swap/re-audit (lexical balanced accuracy 0.4107 < 0.75) and the behavioral readout — whether trust changes decisions (blueprint §0).
 - **Q: Why did earlier drafts have stubs?** The project is phased by design: FYDP I validated the loop and froze the mechanism; P0 replaced the stubs with tested implementations.
 - **Q: What will be live by the end of FYDP II?** The pilot, the Core matrix, the verifier audit and the human evaluation.
 - **Q: What would falsify the thesis?** A correct, evidence-supported minority still losing under trust weighting — or trust never changing the final answer. That is the frozen Go/No-Go.
-- **Q: What is the honest headline today?** "The P0 pipeline is released and tested; the first Core row is not significant, and the remaining rows plus the verifier audit are next."
+- **Q: What is the honest headline today?** "The P0 pipeline is released and tested; the benchmark annotation is complete (calibration passed on κ, defect and unresolved; verifier audit accuracy is a finding); the first Core row is not significant, and the remaining rows plus the pilot are next."
 
 ## 13. Datasets & Sources
 
@@ -467,11 +467,11 @@ Config: `trustcal/configs/datasets.yaml`; blueprint §8; journal `Papev:260-270`
 
 **What Gate 0 proves / does not prove:** proves serving, orchestration and parsing work end to end at 4-bit on one GPU; it does not measure collapse, retrieval or trust.
 
-**Done since:** N1.0 (PASS), 4-bit smoke N1a (20 Nov 2026), FP8 96 GB serving smoke N1b (20 Nov 2026), the first `core3` row (21 Nov 2026), the 8-way throughput measurement (172.7 debates/h, 24 Nov 2026).
+**Done since:** N1.0 (PASS), 4-bit smoke N1a (20 Nov 2026), FP8 96 GB serving smoke N1b (20 Nov 2026), the first `core3` row (21 Nov 2026), the 8-way throughput measurement (172.7 debates/h, 24 Nov 2026), SciClaimBench 24-item calibration annotation + scoring (26 Dec 2026, exit 0 on supplied gates) and verifier audit annotation (26 Dec 2026, accuracy finding).
 
 **The first Core row (`core3`, 798 debates):** B8 62.41% vs B8-no-trust 58.65% — +3.76 points, McNemar p = 0.086, not significant at this n. One row is a direction check, not a result.
 
-**Still pending:** 24-item calibration, verifier audit (150–200 pairs), pilot (100–150 questions), the remaining Core rows, FP8 precision replication, ablations A1–A4, human study, SciClaimBench annotation.
+**Still pending:** pilot (100–150 questions), the remaining Core rows, FP8 precision replication, ablations A1–A4, human study, verifier swap/re-audit, 180 freeze (effort unmeasured).
 
 ### 14.1 Reading the Gate 0 Numbers
 
@@ -624,7 +624,7 @@ Config: `trustcal/configs/datasets.yaml`; blueprint §8; journal `Papev:260-270`
 ## 20. Emergency Answers
 
 - **If you don't know:** "I will come back to that." Pass it to the slide owner from §0.
-- **If asked "is it real or planned?":** use `roadmap.md` and `docs/agent/01_CURRENT_STATE.md` verbatim. Trust math ✅ wired; retrieval routing ✅ implemented; verifier interface ✅ with human audit pending; WP-18 ✅ implemented; ECR 🟡 deprecated; confidence gate 🟡 prompt-only.
+- **If asked "is it real or planned?":** use `roadmap.md` and `docs/agent/01_CURRENT_STATE.md` verbatim. Trust math ✅ wired; retrieval routing ✅ implemented; verifier interface ✅ with annotation complete (accuracy 0.4107 < 0.75, finding; re-audit pending); WP-18 ✅ implemented; ECR 🟡 deprecated; confidence gate 🟡 prompt-only.
 - **If asked "show me the code":** open the file in the question's **Code:** line; the map is in §11.
 - **If asked "what happens if we do X?":** find the scenario in §4 and give the behavior plus file:line.
 - **If asked "why not GPT-4 for everything?":** the mechanism must stay model-agnostic and reproducible on open models; the commercial model is only B7, the optional appendix-only 3-sample GPT-6 Luna ceiling.
@@ -642,7 +642,7 @@ Config: `trustcal/configs/datasets.yaml`; blueprint §8; journal `Papev:260-270`
 
 - [ ] Each presenter knows their slides, word cap, and handoff line.
 - [ ] Weak-spot answers rehearsed from §16.
-- [ ] Status card (§1.2) memorized: loop ✅, trust ✅, retrieval 🟡 (verifier audit pending), WP-18 ✅.
+- [ ] Status card (§1.2) memorized: loop ✅, trust ✅, retrieval 🟡 (annotation complete; verifier accuracy finding), benchmark calibration ✅ on supplied gates (`H_attempt` unmeasured), WP-18 ✅.
 - [ ] Demo path chosen and tested — mock servers if GPUs are unavailable.
 - [ ] Report line references verified against §18.
 - [ ] One person owns the laptop, one the clicker, one the time.

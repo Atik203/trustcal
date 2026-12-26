@@ -1,6 +1,6 @@
 # 01 — Current State
 
-**Snapshot:** 21 November 2026, GPU facts updated 24 November 2026. **Branches:** `main` = `v0.2.1` plus supervisor-report merges through PR #20 (`c55903b`); `dev` is ahead with pre-N1a hardening plus the N1a smoke and Core records. **Tags:** `p0-gate` = `055a244`; `p0-release` = `7f2c11f`. **P0 is released; N1a smoke PASS; N1b FP8 smoke PASS (serving); core3 first Core row COMPLETE 21 Nov 2026 (399+399 debates, B8 0.6241 vs control 0.5865, McNemar p=0.086); post-400 speed A/Bs COMPLETE 24 Nov 2026 (172.7 debates/h at $1.50/GPU-h all-in); v1.5 + sciclaim_180 loader, then Full; host 61635389 STOPPED (warm fallback, ~$0.71/day), credit left $2.67; no other running host.**
+**Snapshot:** 26 December 2026. **Branches:** `main` = `dev` at the benchmark completion merge; earlier releases `p0-gate` = `055a244`, `p0-release` = `7f2c11f`, `v0.2.1`. **P0 is released; N1a smoke PASS; N1b FP8 smoke PASS (serving); core3 first Core row COMPLETE 21 Nov 2026 (399+399 debates, B8 0.6241 vs control 0.5865, McNemar p=0.086); post-400 speed A/Bs COMPLETE 24 Nov 2026 (172.7 debates/h at $1.50/GPU-h all-in); SciClaimBench 24-item calibration annotation + adjudication COMPLETE 26 Dec 2026 (κ 0.7868, defect 0.0509, unresolved 0.0, `H_attempt` unmeasured; scorer exit 0 on supplied gates); separate verifier audit annotation COMPLETE 26 Dec 2026 (κ 0.8204, balanced accuracy 0.4107 < 0.75, scorer exit 2 — finding); 180 freeze not started (`H_attempt` unmeasured); v1.5 + sciclaim_180 loader, then Full; remaining budget $209.25 of the $300 cap, needs $230 new credit.**
 
 This file is the status source of truth. If code and this file disagree, **code wins**; update this file and report the discrepancy. The order of work is `roadmap.md`.
 
@@ -26,7 +26,7 @@ Legend: ✅ real / tested / released; 🟡 implemented but partially wired, unva
 | Trust math | ✅ | `trust/update.py`; 10k-input tests | Simplex projection with floor/ceiling; neutral no-op; claim-count normalization |
 | Injection | ✅ | `orchestrator/injection.py`; tests | One-shot external consensus; neutral control; ties excluded |
 | Retrieval clients | 🟡 | `retrieval/sources.py` | Real HTTP code; live B8 smoke on 19 Nov returned evidence and verdicts. Not all APIs/edge cases are exercised in CI. A 3-failure per-source circuit breaker bounds a dead API. |
-| Verdicts | 🟡 | `retrieval/verifier.py` | Verifier interface landed; default is lexical. Synthetic audit: **0.58 balanced accuracy**. Human audit is **N4, pending** (target ≥0.75, κ ≥0.60) |
+| Verdicts | 🟡 | `retrieval/verifier.py`; `experiments/verifier_audit/`; `benchmark/status.json` | Verifier interface landed; default is lexical. Synthetic audit: **0.58 balanced accuracy**. Human audit **N4 annotation complete 26 Dec 2026** on 179 resolved pairs: κ **0.8204** passes, lexical balanced accuracy **0.4107** < 0.75 (exit 2) — recorded as a finding; swap to NLI/LLM judge and re-audit before a trust-arm claim |
 | Accuracy / CMR / CCR-0 / CCR-E / MPR-weighted / ARR | ✅ | `eval/metrics.py`; tests | Endpoints computed with raw counts and CIs; MPR uses the actual weighted answer |
 | Trust AUROC / Brier / vote calibration | ✅ | `eval/metrics.py` | Secondary endpoints; compare against a constant-1/3 predictor |
 | ECR | 🚫 | `eval/metrics.py` | Deprecated; not a primary or secondary endpoint |
@@ -34,6 +34,7 @@ Legend: ✅ real / tested / released; 🟡 implemented but partially wired, unva
 | Datasets and routing | ✅ | `configs/datasets.yaml` | Revisions pinned; claim-domain routing; stratified sampling; eligible n reported |
 | Core matrix | ✅ | `configs/experiments.yaml`; `run_matrix.py --dry-run` | 4 conditions × 3 datasets (`gpqa_main`, `mmlu_pro`, `hle`) × 2 seeds = **24 rows**; 1,280 GPU-h gate cap (measured throughput puts the remaining rows at ~41.7 GPU-h) |
 | WP-18 placebo/oracle | ✅ | `configs/experiments_full.yaml`; tests | B8-placebo/B8-oracle implemented; v1.3 sign-off pending |
+| SciClaimBench benchmark | 🟡 | `benchmark/status.json`; `benchmark/private/` | 24-item calibration annotated and adjudicated (216 claims; κ 0.7868, defect 0.0509, 0 unresolved); six Yousuf-flagged item problems resolved in `RESOLUTION.md` (future copies fixed, scored batch frozen); `H_attempt` unmeasured (no per-item effort logs) so the 180 freeze has not started |
 | Human evaluation | 🟡 | `scripts/human_eval.py` | Tooling exists; no data; planned for March 2027 |
 | Statistics | ✅ | `eval/stats.py` | Bootstrap/d/McNemar/Holm implemented; analysis waits for data |
 | Docs | ✅ | `docs/agent/` | This set refreshed 9 Nov 2026; `02`, `04`, `06`, `09` are explicitly historical |
@@ -65,13 +66,13 @@ Experiment-ready means:
 
 1. The treatment arm (B8) runs **with** injection and retrieval. — **True.**
 2. The primary metrics (accuracy, CMR) are defined and computed on the actual output. — **True.**
-3. The verifier is validated against human labels. — **Pending (N4).**
+3. The verifier is validated against human labels. — **Measured (annotation complete 26 Dec 2026): κ 0.8204 passes; lexical balanced accuracy 0.4107 is below the 0.75 target (finding, re-audit after NLI/LLM-judge swap).**
 4. The trust operator satisfies its stated bound. — **True.**
 5. The baseline comparisons are matched (same retrieval, prompts, compute). — **True** for B8 vs B8-no-trust and B4-matched.
 6. The matrix fits the time budget. — **True:** 24 Core rows; 1,280 GPU-h is the frozen gate cap. Measured budget: the remaining 23,798-debate programme (36-row Full, cap increase, three ablations, FP8 precision) is 137.80 GPU-h = **$209.26**, under a $220 cap with $10 headroom.
 7. A pilot has passed a pre-registered behavioral gate. — **Pending.** The $15–20 N5/G2 run is replaced by the Core-prefix gate (first 25–50 Core B8/B8-no-trust questions, `--stop-after`); the 25-item Month-1 file is not authored. The 25+25 prefix ran clean 20 Nov 2026 as a feasibility/timing gate only — it is not a G2 pass.
 
-**Status: 1/2/4/5/6 true; 3 and 7 pending.** P0 released the engineering; the 25+25 prefix proved feasibility/timing only, not the pilot gate or the human audit.
+**Status: 1/2/4/5/6 true; 3 measured and below target (finding); 7 pending.** P0 released the engineering; the 25+25 prefix proved feasibility/timing only, not the pilot gate; both human annotation exercises are complete, with the verifier accuracy finding recorded.
 
 ---
 
@@ -87,7 +88,7 @@ The full fix record is `02_P0_FIXES.md` and `experiments/p0/WP-*.md`. Summary:
 | Injection arm had no retrieval/trust | B8 × injection × trust wired; 2×2 executable (P0-3/P0-9) |
 | CCR undefined; MPR used majority; ECR invalid | Accuracy/CMR/CCR-0/CCR-E/MPR-weighted/ARR/AUROC/Brier; ECR deprecated (P0-4) |
 | Trust floor violated; trust lagged positions; verbosity bias | Simplex projection, final-position update, claim-count normalization, telemetry (P0-5) |
-| Verifier was a lexical fallback with no interface | Verifier protocol + lexical/cross-encoder/NLI/LLM-judge implementations + audit harness (P0-6). **Human audit pending N4** |
+| Verifier was a lexical fallback with no interface | Verifier protocol + lexical/cross-encoder/NLI/LLM-judge implementations + audit harness (P0-6). **Human audit annotation complete 26 Dec 2026: κ 0.8204 passes, balanced accuracy 0.4107 < 0.75 — finding; swap and re-audit** |
 | B8 vs B4 confounded; trust line always present | B8-no-trust primary control; B4-matched; trust line removed when disabled (P0-7; landed as historical WP-13) |
 | BrokenMath/ArXiv proof-only; source-by-agent confound | Excluded from primary matrix; claim-domain routing; pinned revisions (P0-8) |
 | Injection protocol persisted / no neutral control | One-shot delivery, external consensus, ties excluded, neutral arm (P0-9) |
@@ -169,7 +170,7 @@ The detailed pre-P0 findings (injection without retrieval, CCR=0 in B8, `evidenc
 - [x] B8 + injection runs end-to-end on mocks, with `consensus`, `targets`, `evidence_introduced`, `final_answer`.
 - [x] Accuracy, CMR, CCR-0, CCR-E, MPR-weighted, ARR, trust AUROC/Brier computed and unit-tested.
 - [x] Trust update satisfies `min >= floor`, `sum == 1` on 10k random inputs.
-- [ ] Verifier human audit: balanced accuracy ≥0.75 on ≥150 pairs, κ ≥0.60. **Pending N4.**
+- [x] Verifier human audit: balanced accuracy ≥0.75 on ≥150 pairs, κ ≥0.60. **Scored 26 Dec 2026 on 179 resolved pairs: κ 0.8204 passes; balanced accuracy 0.4107 fails — finding, re-audit after verifier swap.**
 - [x] B8 vs B8-no-trust differs only in the trust line (historical WP-13).
 - [x] Dataset revisions pinned; eligible n reported per dataset.
 - [x] Core matrix ≤1,500 GPU-h; pre-registration v1.0 + v1.1 erratum frozen.
