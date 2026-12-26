@@ -1,5 +1,14 @@
 """Generate SciClaimBench freeze-180 + full-300 draft batches (original stems only).
 
+ARCHIVE NOTE (2026-12-26): this is the archived original generator from
+2026-11-21, moved from experiments/calibration/draft_items.py into the
+benchmark/ hub. It is kept for provenance only. Its calibration source files
+(per-item cal-001..cal-024 copies) were removed when benchmark/ was cleaned,
+and the batches of record in private/freeze180 and private/full300 carry six
+post-generation corrections (see private/verification/yousuf/RESOLUTION.md).
+Do not run it over those folders: it would overwrite the corrected batches
+and their manifests. Paths below use the pre-consolidation layout.
+
 Produces schema-valid draft items with balanced strata, original question stems
 in the house style, three positions with three atomic claims each, the four
 evidence conditions, and unique IDs. Every item carries status ``drafted`` and

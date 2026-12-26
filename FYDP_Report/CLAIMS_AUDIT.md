@@ -4,6 +4,8 @@
 
 > **Historical record (audit of the report at `8417dc7`).** The release base at the time of this audit was `main` = `dev` = `2ae56a3` (P0 release `7f2c11f`; tags `p0-gate`, `p0-release`). The P0 gate is 13/13; the P0 release recorded 514 tests and the suite then had 523. The report cover now uses the exact paper title, Chapter 3 follows the FYDP~II plan, Chapter 4 is restructured as Implementation and Results, and the separate 6.2 section was removed. The old-to-new tables below are retained as the historical audit of the pre-release text; only rows that state a current status are updated, and those updates are marked in the row text.
 
+> **Later status note (26 Dec 2026):** the annotation items marked pending in this audit are now complete — SciClaimBench 24-item calibration annotation and adjudication were scored 26 Dec 2026 (κ 0.7868, defect 0.0509, unresolved 0.0, exit 0 on supplied gates; `H_attempt` unmeasured), and verifier audit annotation is complete (κ 0.8204; lexical balanced accuracy 0.4107 < 0.75, exit 2, finding; re-audit after NLI/LLM-judge swap). The remaining Core rows, Full, FP8 precision replication and the 180 freeze are still pending. This file remains the historical audit of the 9 Nov 2026 report.
+
 **Mode and authorship rung**
 - Existing chapters (`0.1`–`3`, `5`): **Mode 1 — edit/polish**, **rung B** (author wrote; agent edits for clarity, claims, and consistency).
 - `4.implementation.tex` and `6.conclusion.tex`: **Mode 2 — project-grounded drafting**, **rung C** (agent drafts from project evidence; author must verify and revise).

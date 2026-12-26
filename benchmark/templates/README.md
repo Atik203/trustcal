@@ -1,7 +1,8 @@
-# Templates — the forms you fill and send back
+# Templates - the forms you fill and send back
 
-Every task has one form. Use the form as it is: same header row, same columns, nothing added. If a column
-is missing, ask Atik — do not invent one.
+All annotation and adjudication is complete (26 Dec 2026); this page is kept as the form index. Every
+task has one form. Use the form as it is: same header row, same columns, nothing added. If a column
+is missing, ask Atik - do not invent one.
 
 **Guide:** [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md) · **Hub:** [`README.md`](../README.md)
 
@@ -29,8 +30,9 @@ The verifier adjudication sheet has no verifier label column on purpose; the ans
 4. Check the row count: 216 on SciClaimBench, 180 on the verifier sheet.
 5. Send the file and your checklist to Atik directly — WhatsApp file or Drive link — and post the filename
    plus row count in the group.
-6. Never commit a filled sheet, never email it, and never paste rows into an AI tool. Atik copies your file
-   to the plain name (`rater1.csv`) only after every sheet is in.
+6. Never commit a filled sheet, never email it, and never paste rows into an AI tool. Atik files your
+   received copy under its submitted name (`rater1_sci_PR.csv`, `adjudication_sci_RK.csv`, etc.) under
+   `benchmark/private/`; the blank templates stay blank.
 
 ## Rules that keep the data usable
 

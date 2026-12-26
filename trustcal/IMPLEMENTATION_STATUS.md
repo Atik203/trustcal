@@ -99,7 +99,7 @@ python scripts/pilot_report.py --dir results/pilot/gpqa/seed1
 - `experiments/pilot-month1/questions.json` is absent; two labelers must author and freeze 25 questions before `--arm pilot` (the template is not a usable set).
 - B9/B10 fidelity; B7 needs `OPENAI_API_KEY`; the Final 96GB stack and its `quant: auto` checkpoints have not been smoke-tested.
 - Dataset loaders: all five are normalized through one adapter, but only GPQA's columns are covered by a real download; BrokenMath/BrokenArXiv/HLE/MMLU-Pro key mappings are unit-tested synthetically and must be checked against the live releases before the matrix.
-- LangGraph port absent; retrieval default is lexical; the cross-encoder/LLM judge is not installed or wired; live PubMed/arXiv/S2 calls are unmeasured.
+- LangGraph port absent; retrieval default is lexical; the cross-encoder/LLM judge is not installed or wired; live PubMed/arXiv/S2 calls are unmeasured. Human verifier annotation is complete (26 Dec 2026: κ 0.8204; lexical balanced accuracy 0.4107 < 0.75, exit 2 — finding; swap to NLI/LLM judge and re-audit before a trust-arm claim; see `experiments/verifier_audit/status.json`).
 - Human evaluation needs two raters and real records; `human_eval.py` has no tests; its kappa treats Likert labels as nominal, not ordinal.
 - Matrix table reports seed-level point estimates plus 95% bootstrap CIs; paired significance tests (McNemar/paired bootstrap) exist but are not wired into an automatic comparison table.
 - `datasets.yaml` and `experiments.yaml` deliberately differ on seeds and caps (loader metadata vs matrix source). The mismatch is documented, not a bug, but editing one without the other will desynchronize the gate from a real run.

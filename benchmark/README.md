@@ -32,10 +32,10 @@ the rows that remained; late sheets were accepted and dated (Prottoy's verifier 
 | Prottoy, rater 1 🟢 | label both sheets alone — **complete, both sheets received (SciClaimBench 17 Dec, verifier 21 Dec 2026)** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Salman, rater 2 🟢 | label both sheets alone — **complete, both sheets received 14 Dec 2026** | 216 + 180 rows | [`tasks/01_RATER.md`](tasks/01_RATER.md) | 🟢 Complete |
 | Yousuf, verifier 🟢 | check the 24 drafted items — **complete, 24 checklists + problem list received 18 Dec 2026 (6 problems flagged)** | 24 items | [`tasks/03_AUTHOR.md`](tasks/03_AUTHOR.md) | 🟢 Complete |
-| Rakib + Limu, adjudicators ⏳ | settle rows the raters disagree on, run defect review | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | after Atik's all-clear |
-| Atik, benchmark owner ⏳ | build sheets, run the score, **last** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | after adjudication |
+| Rakib + Limu, adjudicators 🟢 | settle rows the raters disagree on, run defect review — **complete, both adjudication books filed 26 Dec 2026** | 216 + 180 rows | [`tasks/02_ADJUDICATOR.md`](tasks/02_ADJUDICATOR.md) | 🟢 Complete |
+| Atik, benchmark owner 🟢 | build sheets, run the score, **last** — **complete: calibration scored 26 Dec 2026, exit 0** | — | [`tasks/04_AGENT_PILOT.md`](tasks/04_AGENT_PILOT.md) | 🟢 Complete |
 
-Legend: 🟢 complete · ⏳ pending.
+Legend: 🟢 complete · ⏳ pending. All five roles are complete.
 
 First annotation of your life? Read [`MEMBER_GUIDE.md`](MEMBER_GUIDE.md) first. It shows a real sheet
 row, one worked label, and the five mistakes that waste the most time. If you want the whole map on one
@@ -45,8 +45,8 @@ page first — ladder, roles, vocabulary — that is [`tasks/00_OVERVIEW.md`](ta
 
 | Sheet | Where it is | Column to fill | Allowed values, exact spelling | Rows |
 | --- | --- | --- | --- | --- |
-| SciClaimBench | `private/calibration/sheets/rater1.csv` (Prottoy) or `rater2.csv` (Salman) | `verdict` | `support` · `contradict` · `neutral` | 216 |
-| Verifier audit | `private/verifier/sheets/rater1.csv` (Prottoy) or `rater2.csv` (Salman) | `label` | `supported` · `contradicted` · `unverifiable` | 180 |
+| SciClaimBench | filed `private/calibration/sheets/rater1_sci_PR.csv` (Prottoy) or `rater2_sci_SA.csv` (Salman); blank templates `rater1.csv` / `rater2.csv` | `verdict` | `support` · `contradict` · `neutral` | 216 |
+| Verifier audit | filed `private/verifier/sheets/rater1_ver_PR.csv` (Prottoy) or `rater2_ver_SA.csv` (Salman); blank templates `rater1.csv` / `rater2.csv` | `label` | `supported` · `contradicted` · `unverifiable` | 180 |
 
 Both sheets live inside this folder, so the links in your pack open straight to them. The two spellings
 are deliberate: SciClaimBench says `support`, the verifier audit says `supported`. A label copied from one
@@ -76,9 +76,20 @@ claim, never one question.
   0.9 or 0.5, notes empty. One label corrected under the codebook rule that empty passages are always
   `unverifiable`: `vf-150` was `contradicted` and is now `unverifiable`; every other label is unchanged.)
 
-Adjudicators and Atik use those files for the next step. Salman reported roughly 10 hours total across
-both sheets (14 Dec 2026); no per-sheet split or per-item effort file was recorded, so his hours are
-noted here rather than entered item by item. Prottoy's hours are not reported yet.
+Adjudicators and Atik used those files. Salman reported roughly 10 hours total across both sheets
+(14 Dec 2026); no per-sheet split or per-item effort file was recorded, so his hours are noted here
+rather than entered item by item. Prottoy's hours were not reported, nor were Rakib's, Limu's or
+Atik's; no per-item effort CSV was collected.
+
+**Filed adjudication books (26 Dec 2026):**
+
+- SciClaimBench, Rakib (216 rows): [`private/calibration/sheets/adjudication_sci_RK.csv`](private/calibration/sheets/adjudication_sci_RK.csv)
+  — rater agreement 188/216, final labels `support` 110 / `contradict` 68 / `neutral` 38,
+  11 flagged defects (0.0509 of rows), 0 unresolved.
+- Verifier audit, Limu (180 rows): [`private/verifier/sheets/adjudication_ver_LM.csv`](private/verifier/sheets/adjudication_ver_LM.csv)
+  — rater agreement 158/180, final labels `unverifiable` 80 / `supported` 48 / `contradicted` 51 /
+  `unresolved` 1 (`vf-109`), 15 flagged defects (0.0833 of rows). `vf-056` corrected to `contradicted`
+  under the codebook; no other label changed after review.
 
 **Submitted verifier files (received 18 Dec 2026 via PR #55, filed in this folder):**
 
@@ -89,7 +100,9 @@ noted here rather than entered item by item. Prottoy's hours are not reported ye
 - Six problems flagged for Atik to fix and Yousuf to re-check: `cal-002-a0-c3` (wording unclear),
   `cal-003-a2-c2` (needs the randomised-trials-only passage), `cal-008-a1-c2` (three outcomes in one
   claim), `cal-010-a2-c2` (compound claim), `cal-011-a0-c3` (two relations in one claim), and the `cal-022`
-  agent-2 answer (birthday-attack threshold inconsistent with its own evidence).
+  agent-2 answer (birthday-attack threshold inconsistent with its own evidence). Resolution:
+  [`private/verification/yousuf/RESOLUTION.md`](private/verification/yousuf/RESOLUTION.md) — fixes
+  applied to the unlabelled `freeze180`/`full300` copies; the scored calibration batch stays frozen.
 - **Atik only** — these files quote gold verdicts and rationales; raters and adjudicators never open them.
 
 ## 4. Filling a sheet, first time
@@ -109,12 +122,12 @@ noted here rather than entered item by item. Prottoy's hours are not reported ye
    line break, so use the formula, not the editor's line number.
 6. **Send the files to Atik** (WhatsApp file or Drive link) and post in the team group:
    `rater1_sci_PR.csv — 216 rows — 4 hard rows`. Contact details are deliberately not in this public
-   folder: use the team group you already have, or ask Atik in person. Atik assembles your files into
-   the plain names before scoring.
+   folder: use the team group you already have, or ask Atik in person. Atik files your copy under its
+   `rater1_*`/`rater2_*` name before scoring.
 
-Never commit a filled sheet. Never email it. Never paste a claim or passage into ChatGPT or any other AI
-tool. The sheets here are blank on purpose; a filled sheet is work that must not leak before
-adjudication.
+Never commit a filled sheet yourself. Never email it. Never paste a claim or passage into ChatGPT or any
+other AI tool. The blank templates stay blank on purpose; Atik files the received copies under
+`benchmark/private/` as the team record after adjudication.
 
 ## 5. The three labels
 
@@ -148,6 +161,27 @@ A failed κ is a finding, not a team failure: keep the batch, fix the codebook, 
 relabels rows to move a number. If effort or defects fail, the next batch is cut to 120 items instead of
 180.
 
+**Calibration result (scored 26 Dec 2026):** `validate_items.py score` on the filed rater sheets and
+Rakib's adjudication book, without `--effort`, exited **0**:
+
+| Gate | Measured | Target | Status |
+| --- | --- | --- | --- |
+| Cohen's κ | 0.7868 (188/216 rows agree) | ≥ 0.75 | ✅ pass |
+| Defect rate | 0.0509 (11/216) | ≤ 0.15 | ✅ pass |
+| Unresolved rate | 0.0 (0/216) | ≤ 0.05 | ✅ pass |
+| `H_attempt` | not measured (`null`) | ≤ 2.0 h/item | ⚪ unmeasured — no per-item effort logs; Salman reported ~10 h total, others not reported |
+
+The scorer's `passed: true` covers the supplied gates only. The item batch stays frozen as scored
+(`manifest.json` hash unchanged); the six Yousuf-flagged corrections are applied to the unlabelled
+`freeze180`/`full300` copies (see [`private/verification/yousuf/RESOLUTION.md`](private/verification/yousuf/RESOLUTION.md)).
+Because `H_attempt` is unmeasured, the 180-item freeze does not start until effort is recorded or the
+requirement is formally waived.
+
+**Verifier audit (separate gate, scored 26 Dec 2026):** on the 179 resolved pairs (180 minus
+`vf-109`, unresolved), inter-rater κ is **0.8204** (158/179 agree, target ≥ 0.60 ✅); the pipeline
+verifier's balanced accuracy is **0.4107** (accuracy 0.5161, coverage 0.3464, target ≥ 0.75) —
+**target not met**, scorer exit **2**. This is recorded as a finding under the protocol, not a pass.
+
 ## 7. The ladder
 
 | Size | Role | Split | Starts when | On pass |
@@ -168,12 +202,12 @@ no-go markers and are not built.
 | `templates/` | submission checklists and effort logs | everyone |
 | `schema.md`, `item.template.json` | the item format, one filled skeleton | Yousuf, Atik |
 | `annotation/effort.template.csv` | the effort-log header members copy | everyone |
-| `validate_items.py`, `draft_items.py` | the validator and the item generator | Yousuf may run the check; Atik owns the rest |
-| `private/calibration/sheets/`, `private/verifier/sheets/` | the blank sheets: two per round plus the adjudication file | **raters see only their own; adjudicators see the adjudication files** |
+| `validate_items.py`, `draft_items.py` | the validator and the item generator (`draft_items.py` is archived provenance from 21 Nov 2026; do not rerun it over the corrected batches) | Yousuf may run the check; Atik owns the rest |
+| `private/calibration/sheets/`, `private/verifier/sheets/` | blank templates plus the filed rater sheets and adjudication books | **raters see only their own; adjudicators see the adjudication files** |
 | `private/calibration_items.jsonl` | the 24 drafted items **with gold answers** | **Yousuf and Atik only** |
 | `private/calibration_*.jsonl` | the same items split by subject | **Yousuf and Atik only** |
-| `private/verification/yousuf/` | Yousuf's 24 item checklists and problem list **with gold verdicts** | **Yousuf and Atik only** |
-| `private/freeze180/`, `private/full300/` | the 180 and 300 batches, not in play yet | **Atik only** |
+| `private/verification/yousuf/` | Yousuf's 24 item checklists, problem list and [`RESOLUTION.md`](private/verification/yousuf/RESOLUTION.md) **with gold verdicts** | **Yousuf and Atik only** |
+| `private/freeze180/`, `private/full300/` | the 180 and 300 batches, not in play yet (the six calibration corrections are applied) | **Atik only** |
 | `private/pilot/` | the finished pilot batch | Atik only |
 | the verifier answer key | held by Atik outside this folder | **Atik only, never anyone else** |
 
@@ -207,18 +241,20 @@ python benchmark/validate_items.py check --items benchmark/private/calibration_i
 python benchmark/validate_items.py sheets --items benchmark/private/calibration_items.jsonl \
   --out benchmark/private/calibration/sheets
 
-# score, once every human sheet is in
+# score (completed 26 Dec 2026; --effort omitted because no per-item effort logs were collected)
 python benchmark/validate_items.py score \
-  --rater1 benchmark/private/calibration/sheets/rater1.csv \
-  --rater2 benchmark/private/calibration/sheets/rater2.csv \
-  --adjudication benchmark/private/calibration/sheets/adjudication.csv \
-  --effort benchmark/private/calibration/sheets/effort.csv \
+  --rater1 benchmark/private/calibration/sheets/rater1_sci_PR.csv \
+  --rater2 benchmark/private/calibration/sheets/rater2_sci_SA.csv \
+  --adjudication benchmark/private/calibration/sheets/adjudication_sci_RK.csv \
   --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05
 ```
 
-`score` exits `0` when all gates pass, `2` when one fails, `1` when an input is incomplete or empty.
-Empty is never a pass. The 180 and 300 batches use the same commands against `private/freeze180/` and
-`private/full300/` — see [`FULLBENCH_PLAN.md`](FULLBENCH_PLAN.md).
+The command exited `0`: κ 0.7868, defect rate 0.0509, unresolved rate 0.0, `h_attempt: null`.
+Passing the blank `effort.csv` template would be an incomplete input (exit 1), so the unmeasured
+effort gate is reported explicitly rather than as a pass. `score` exits `0` when all supplied gates
+pass, `2` when one fails, `1` when an input is incomplete or empty. Empty is never a pass. The 180
+and 300 batches use the same commands against `private/freeze180/` and `private/full300/` — see
+[`FULLBENCH_PLAN.md`](FULLBENCH_PLAN.md).
 
 ## 11. Glossary
 

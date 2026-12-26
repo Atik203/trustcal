@@ -6,6 +6,8 @@
 **Manuscript:** `cas-sc-template.tex`
 **Audit:** `CLAIMS_AUDIT.md`
 
+> **Later status note (26 Dec 2026):** benchmark annotation is complete. SciClaimBench 24-item calibration scored exit 0 on supplied gates (κ 0.7868, defect 0.0509, unresolved 0.0; `H_attempt` unmeasured — no effort logs); six Yousuf-flagged item problems resolved in `benchmark/private/verification/yousuf/RESOLUTION.md`; separate verifier audit annotation complete (κ 0.8204; lexical balanced accuracy 0.4107 < 0.75, exit 2, finding). The 180 freeze has not started. The manuscript below remains the 9 Nov 2026 P0-era draft; no efficacy result is claimed.
+
 **Title:** “The Boundaries of Evidence-Grounded Trust in Multi-Agent Scientific Debate, with a Controlled Benchmark for Sycophantic Consensus.” The title uses “with” rather than a colon, following the course teacher’s formatting preference. “Controlled” is used until the causal estimand is formally defined. The FYDP report cover now uses the same exact title only; no registered-title or cover note is included.
 
 ## What this branch does

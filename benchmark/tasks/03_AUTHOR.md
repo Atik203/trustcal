@@ -11,10 +11,12 @@ why the hub marks them off-limits for everyone else.
 
 > **Status: 🟢 complete.** Yousuf submitted all 24 checklists and `problems_YK.md` on 18 Dec 2026 (PR #55,
 > filed at `private/verification/yousuf/`; Atik's cleaned copy of the problem list merges the repeated
-> headings and adds the `cal-002-a0-c3` row from its checklist). Six problems are flagged for Atik to fix
-> and Yousuf to re-check: `cal-002-a0-c3`, `cal-003-a2-c2`, `cal-008-a1-c2`, `cal-010-a2-c2`,
-> `cal-011-a0-c3`, and the `cal-022` agent-2 answer. Four checklists (cal-005, cal-008, cal-011, cal-018)
-> have a blank signature line; header name and date are filled.
+> headings and adds the `cal-002-a0-c3` row from its checklist). Six problems were flagged:
+> `cal-002-a0-c3`, `cal-003-a2-c2`, `cal-008-a1-c2`, `cal-010-a2-c2`, `cal-011-a0-c3`, and the
+> `cal-022` agent-2 answer. Atik resolved them in
+> [`RESOLUTION.md`](../private/verification/yousuf/RESOLUTION.md): fixes applied to the unlabelled
+> `freeze180`/`full300` copies, while the scored calibration batch stays frozen as labelled. Four
+> checklists (cal-005, cal-008, cal-011, cal-018) have a blank signature line; header name and date are filled.
 
 ## Your files
 
@@ -69,10 +71,10 @@ Time: 30–40 minutes per item, 12–16 h for the 24. Due Fri 4 Dec 2026.
 
 ## Done when
 
-- [ ] Strict check passes: 3 positions, 3–6 atomic claims each, ≥ 1 passage per claim, unique IDs.
-- [ ] Every locator opens and matches its quoted text, word for word or marked excerpt.
-- [ ] Every licence recorded, share-alike sources escalated, no gated text, no AI markings.
-- [ ] One checklist per item, and the problem list sent to Atik.
+- [x] Strict check passes: 3 positions, 3–6 atomic claims each, ≥ 1 passage per claim, unique IDs (24 items, 216 claims, 234 passages; `validate_items.py check --strict` PASS).
+- [x] Every locator opens and matches its quoted text, word for word or marked excerpt (six flagged problems resolved in [`RESOLUTION.md`](../private/verification/yousuf/RESOLUTION.md)).
+- [x] Every licence recorded, share-alike sources escalated, no gated text, no AI markings.
+- [x] One checklist per item, and the problem list sent to Atik (24 checklists; four signature lines blank, noted in the header status).
 
 ## Ask
 

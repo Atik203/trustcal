@@ -17,13 +17,14 @@ Index of every experimental run for the trustcal pipeline. One folder per experi
 
 | Gate | Folder | State |
 | --- | --- | --- |
-| SciClaimBench 24-item calibration | [`../benchmark/`](../benchmark/README.md) | **BLOCKED on humans** — 24 drafts schema-valid (216 claims); 0 human labels |
-| Verifier audit (N4) | [`verifier_audit/`](verifier_audit/README.md) | **READY FOR ANNOTATION** — 180 real SciFact dev pairs; 0 human labels |
-| B8 pipeline-pair audit | [`verifier_audit/`](verifier_audit/README.md) | **BLOCKED** — needs a B8 retrieval run; the B7 smoke has no verdicts |
+| SciClaimBench 24-item calibration | [`../benchmark/`](../benchmark/README.md) | **COMPLETE** — scored 26 Dec 2026: κ 0.7868, defect 0.0509, unresolved 0.0, exit 0; `h_attempt` unmeasured (no effort logs) |
+| Verifier audit (N4) | [`verifier_audit/README.md`](verifier_audit/README.md) | **SCORED** — 180 rows, 179 resolved; inter-rater κ 0.8204 (pass), balanced accuracy 0.4107 vs 0.75 target (**not met, finding**, exit 2) |
+| B8 pipeline-pair audit | [`verifier_audit/README.md`](verifier_audit/README.md) | **BLOCKED** — needs a B8 retrieval run; the B7 smoke has no verdicts |
 
-These are annotation gates, not completed experiments. No κ, balanced-accuracy, or
-gold-evidence result exists yet. SciFact and gated benchmark text stay under
-`private/` and are gitignored.
+The calibration and verifier-audit human annotation is complete; the verifier-audit accuracy target
+is a recorded finding, not a pass. No gold-evidence efficacy result exists yet. SciFact and gated
+benchmark text stay under `experiments/verifier_audit/private/` and are gitignored; filed member sheets
+live under [`../benchmark/private/`](../benchmark/README.md).
 
 ## Conventions
 

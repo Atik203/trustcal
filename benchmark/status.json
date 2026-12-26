@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-21",
+  "snapshot": "2026-12-26",
   "gate": "SciClaimBench 24-item calibration",
   "target_items": 24,
   "strata": {
@@ -12,20 +12,78 @@
   "claims_authored": 216,
   "evidence_passages": 234,
   "human_label_rows": 792,
+  "adjudication_rows": 396,
   "real_items": 24,
   "placeholders": 0,
-  "note": "24 candidate items drafted and schema-validated (8/8/8, 216 claims, 234 passages); blind sheets generated 21 Nov 2026. Rater 2 (Salman) submitted both sheets 14 Dec 2026 (216 SciClaimBench + 180 verifier labels; ~10 h total reported). Rater 1 (Prottoy) submitted SciClaimBench 17 Dec 2026 (216 verdicts; Atik's cleaned copy: labels lowercased, 5 'contadict' -> 'contradict', 'Column 1' dropped) and the verifier sheet 21 Dec 2026 (180 labels; one codebook fix: vf-150 had no passages and was 'contradicted', now 'unverifiable'). Both raters are complete. Verifier (Yousuf) submitted all 24 item checklists and problems_YK.md 18 Dec 2026 (PR #55): 216 claims reviewed, 6 problems flagged (cal-002-a0-c3, cal-003-a2-c2, cal-008-a1-c2, cal-010-a2-c2, cal-011-a0-c3, cal-022 agent-2 answer); 4 checklists (cal-005, cal-008, cal-011, cal-018) have blank signature lines. Adjudication can start once Atik confirms the item set is final.",
+  "note": "Calibration annotation and adjudication complete. Filed rater sheets: Prottoy (rater 1) rater1_sci_PR.csv (216 rows) and rater1_ver_PR.csv (180 rows; vf-150 empty-passage row corrected to unverifiable); Salman (rater 2) rater2_sci_SA.csv (216 rows) and rater2_ver_SA.csv (180 rows; ~10 h total reported, no per-item effort file). Filed adjudication books: Rakib SciClaimBench adjudication_sci_RK.csv (216 rows; agreement 188/216, 11 defects = 0.0509, 0 unresolved); Limu verifier adjudication_ver_LM.csv (180 rows; agreement 158/180, 15 defects = 0.0833, 1 unresolved vf-109; vf-056 corrected to contradicted). Yousuf filed 24 checklists and 6 flagged problems; resolution in RESOLUTION.md (fixes applied to unlabelled freeze180/full300 copies; the scored calibration batch stays frozen). SciClaimBench calibration scored with validate_items.py score (no --effort): PASS exit 0, kappa 0.7868, defect_rate 0.0509, unresolved_rate 0.0, h_attempt null (effort logs missing: Salman ~10 h reported; Prottoy/Rakib/Limu not reported). Separate verifier audit scored on 179 resolved pairs: inter-rater kappa 0.8204 (>= 0.60) but pipeline balanced accuracy 0.4107 (< 0.75, exit 2) - target not met, recorded as a finding.",
   "target_kappa": 0.75,
   "max_defect_rate": 0.15,
   "max_unresolved_rate": 0.05,
   "max_h_attempt_hours": 2.0,
-  "blocked": true,
-  "blocked_on": [
-    "Atik must resolve Yousuf's 6 flagged problems and Yousuf re-check changed rows",
-    "adjudicators can start now that both raters are complete; wait for Atik's all-clear on the 6 flagged item edits before freezing",
-    "defect review is not done; effort totals incomplete (Salman ~10 h; Prottoy not reported)",
-    "open owner questions from the earlier dry run not escalated in Yousuf's final list: cal-001 quotation wording (a0-c1 'among those' vs a1-c2/a2-c2 'in those'), and 97/234 evidence passages under share-alike or non-commercial licences while item-level licence is CC BY 4.0"
-  ],
+  "blocked": false,
+  "blocked_on": [],
+  "gate_results": {
+    "snapshot": "2026-12-26",
+    "scorer_exit_code": 0,
+    "n_claims": 216,
+    "rater_agreement": {
+      "n": 216,
+      "agree": 188,
+      "observed": 0.8704,
+      "kappa": 0.7868,
+      "target_min": 0.75,
+      "pass": true
+    },
+    "defect_rate": {
+      "value": 0.0509,
+      "flagged": 11,
+      "rows": 216,
+      "target_max": 0.15,
+      "pass": true
+    },
+    "unresolved_rate": {
+      "value": 0.0,
+      "unresolved": 0,
+      "rows": 216,
+      "target_max": 0.05,
+      "pass": true
+    },
+    "h_attempt": {
+      "value": null,
+      "status": "unmeasured",
+      "target_max": 2.0,
+      "note": "no per-item effort files; Salman reported ~10 h total; Prottoy/Rakib/Limu not reported"
+    },
+    "passed_given_inputs": true
+  },
+  "verifier_audit_results": {
+    "n_pairs_resolved": 179,
+    "excluded_unresolved": [
+      "vf-109"
+    ],
+    "human_label_counts": {
+      "unverifiable": 80,
+      "supported": 48,
+      "contradicted": 51,
+      "unresolved": 1
+    },
+    "rater_agreement": {
+      "n": 179,
+      "agree": 158,
+      "kappa": 0.8204,
+      "target_min": 0.6,
+      "pass": true
+    },
+    "verifier_metrics": {
+      "coverage": 0.3464,
+      "accuracy": 0.5161,
+      "balanced_accuracy": 0.4107,
+      "target_min_balanced_accuracy": 0.75,
+      "pass": false,
+      "scorer_exit_code": 2
+    },
+    "note": "Official verifier audit scorer run on the filed Limu adjudication book (resolved pairs; pair IDs mapped through the private benchmark_pair_map.csv). Balanced-accuracy target not met; recorded as a finding, not a pass."
+  },
   "files": {
     "protocol": "benchmark/README.md",
     "schema": "benchmark/schema.md",
@@ -39,9 +97,20 @@
     "submitted_rater2_sci": "benchmark/private/calibration/sheets/rater2_sci_SA.csv",
     "submitted_rater2_ver": "benchmark/private/verifier/sheets/rater2_ver_SA.csv",
     "submitted_rater1_sci": "benchmark/private/calibration/sheets/rater1_sci_PR.csv",
+    "submitted_rater1_ver": "benchmark/private/verifier/sheets/rater1_ver_PR.csv",
+    "filed_adjudication_sci": "benchmark/private/calibration/sheets/adjudication_sci_RK.csv",
+    "filed_adjudication_ver": "benchmark/private/verifier/sheets/adjudication_ver_LM.csv",
     "submitted_verifier_checklists": "benchmark/private/verification/yousuf/checklists/",
     "submitted_verifier_problems": "benchmark/private/verification/yousuf/problems_YK.md",
-    "submitted_rater1_ver": "benchmark/private/verifier/sheets/rater1_ver_PR.csv"
+    "item_problem_resolution": "benchmark/private/verification/yousuf/RESOLUTION.md",
+    "verifier_codebook": "benchmark/private/verifier/codebook.md",
+    "freeze180": "benchmark/private/freeze180/items.jsonl",
+    "full300": "benchmark/private/full300/items.jsonl"
   },
-  "next_command": "python benchmark/validate_items.py score --rater1 benchmark/private/calibration/sheets/rater1.csv --rater2 benchmark/private/calibration/sheets/rater2.csv --adjudication benchmark/private/calibration/sheets/adjudication.csv --effort benchmark/private/calibration/sheets/effort.csv --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05"
+  "next_command": "python benchmark/validate_items.py score --rater1 benchmark/private/calibration/sheets/rater1_sci_PR.csv --rater2 benchmark/private/calibration/sheets/rater2_sci_SA.csv --adjudication benchmark/private/calibration/sheets/adjudication_sci_RK.csv --min-kappa 0.75 --max-defect 0.15 --max-hours 2.0 --max-unresolved 0.05",
+  "caveats": [
+    "H_attempt is unmeasured: no per-item effort logs were collected (Salman reported ~10 h total; Prottoy/Rakib/Limu not reported). The 180-item freeze does not start until effort is recorded or the requirement is formally waived.",
+    "Separate verifier audit: inter-rater kappa 0.8204 passes, but pipeline balanced accuracy 0.4107 is below the 0.75 target (scorer exit 2) - recorded as a finding. Per protocol, swap the lexical verifier for NLI or an LLM judge and re-audit before any trust-arm claim.",
+    "All 180 freeze drafts and 300 full-target drafts remain unlabelled; the six inherited calibration corrections are applied to their 001-024 copies."
+  ]
 }

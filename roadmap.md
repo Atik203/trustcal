@@ -6,12 +6,13 @@ Phase-by-phase execution plan for **November 2026 – December 2027**. This file
 
 **Paper title:** *The Boundaries of Evidence-Grounded Trust in Multi-Agent Scientific Debate, with a Controlled Benchmark for Sycophantic Consensus.*
 
-**Current status (20 November 2026):**
+**Current status (26 December 2026):**
 
 | Item | Value |
 |---|---|
 | Branches | `main` = release/deployed frontend; `dev` = development |
-| Release tip | past PR #23 on both `main` and `dev` (core3 complete); `p0-release` tag = `7f2c11f` |
+| Release tip | past PR #58 on both `main` and `dev`; benchmark completion merged after it; `p0-release` tag = `7f2c11f` |
+| Benchmark | SciClaimBench 24-item calibration scored 26 Dec 2026: κ 0.7868, defect 0.0509, unresolved 0.0, exit 0 on supplied gates; `H_attempt` unmeasured (no effort logs). Verifier audit annotation complete: κ 0.8204, lexical balanced accuracy 0.4107 < 0.75 (exit 2, finding). Six Yousuf-flagged items resolved in `benchmark/private/verification/yousuf/RESOLUTION.md` |
 | Tags | `p0-gate` = `055a244`; `p0-release` = `7f2c11f` |
 | P0 gate | **13/13 passed, 0 failed, 0 pending** |
 | Tests | **661 passed** (514 at the P0 release) |
@@ -246,6 +247,8 @@ Then run `configs/experiments_precision.yaml`.
 
 **Acceptance:** 24-item calibration report; 180-item freeze with κ and defect rate; 300-item target only if the 180 set is clean.
 
+**Status (26 Dec 2026):** 24-item calibration annotation and adjudication complete and scored: 216 claim rows, agreement 188/216, κ **0.7868** ≥ 0.75, defect rate **0.0509** ≤ 0.15 (11 defects), unresolved **0.0** ≤ 0.05; `H_attempt` **unmeasured** (no per-item effort logs; Salman reported ~10 h total; Prottoy/Rakib/Limu not reported) — scorer exit 0 on the supplied gates with `h_attempt: null`. The batch stays frozen as scored. Six item problems Yousuf flagged are resolved in `benchmark/private/verification/yousuf/RESOLUTION.md`; fixes were applied to the unlabelled `freeze180`/`full300` copies only. The 180-item freeze does not start until effort is recorded or formally waived.
+
 **Owner:** P3 + members 2–6.
 
 ---
@@ -257,6 +260,8 @@ Then run `configs/experiments_precision.yaml`.
 **Scope:** 180 hand-labeled claim–passage pairs, two annotators; balanced accuracy, precision/recall/F1, coverage, Cohen's κ; shared vs private claim accuracy; optional NLI/LLM-judge comparison.
 
 **Acceptance:** balanced accuracy ≥0.75 and κ ≥0.60. If 0.60–0.75, swap to NLI/LLM judge and re-audit. If <0.60, the paper becomes a measurement/negative result; do not claim a high-q result.
+
+**Status (26 Dec 2026):** annotation and adjudication complete — 180 rows (1 unresolved, `vf-109`; 179 resolved pairs), two raters, filed under `benchmark/private/verifier/sheets/`. Inter-rater κ **0.8204** passes; lexical verifier coverage 0.3464, accuracy 0.5161, balanced accuracy **0.4107** (< 0.75, scorer exit 2) — **finding**, not a pass. Before any trust-arm claim, swap to NLI/LLM judge and re-audit. See `experiments/verifier_audit/status.json`.
 
 **Owner:** P6 + members 2–6.
 

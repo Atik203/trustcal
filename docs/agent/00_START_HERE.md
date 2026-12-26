@@ -1,6 +1,6 @@
 # 00 — Start Here
 
-**Status date:** 24 November 2026. **P0 engineering is released.** `main` = `dev` = `v0.2.1`; tags `p0-gate` = `055a244` and `p0-release` = `7f2c11f`. 13/13 gate checks, **663 tests** (`pytest -q`), both manuscripts compile with 0 errors/undefined refs.
+**Status date:** 26 December 2026. **P0 engineering is released.** `main` = `dev` through the benchmark completion merge; tags `p0-gate` = `055a244` and `p0-release` = `7f2c11f` (`v0.2.1`). 13/13 gate checks, **663 tests** (`pytest -q`), both manuscripts compile with 0 errors/undefined refs. **Benchmark annotation is complete:** SciClaimBench 24-item calibration scored exit 0 on supplied gates (κ 0.7868, defect 0.0509, unresolved 0.0; `H_attempt` unmeasured — no per-item effort logs); separate verifier audit annotation complete (κ 0.8204; lexical balanced accuracy 0.4107 < 0.75, exit 2 — finding, re-audit after NLI/LLM-judge swap); six Yousuf-flagged item problems resolved in `benchmark/private/verification/yousuf/RESOLUTION.md` (fixes applied to the unlabelled 180/300 copies; scored batch frozen).
 
 **Project title:** *The Boundaries of Evidence-Grounded Trust in Multi-Agent Scientific Debate, with a Controlled Benchmark for Sycophantic Consensus.*
 
@@ -8,18 +8,18 @@
 > - P0 is **released**, not proposed. There are **no efficacy results**.
 > - Order of work: `roadmap.md`. Design: `03_EXPERIMENT_PLAN.md`. Status: `01_CURRENT_STATE.md`.
 > - **Passed:** 18 GB test gate (N1.0), 4-bit smoke (N1a), FP8 96 GB serving smoke (N1b), first Core row (`core3`, 798 debates), and the concurrency/cost measurement — **172.7 debates/h at $1.50/GPU-h all-in**, 3.3× the 52.2/h 2-way eager baseline.
-> - **Not done:** the remaining 22 Core rows (7,202 debates), Full, the FP8 precision replication (600 debates), SciClaimBench annotations.
+> - **Not done:** the remaining 22 Core rows (7,202 debates), Full, the FP8 precision replication (600 debates), the 180 freeze (waits on effort recording or a waiver), the verifier swap/re-audit (accuracy finding), and the 300 target.
 > - Do **not** run the Core matrix before the pilot passes G2.
 > - **Core v1.0:** 4 conditions (B3, B4-matched, B8-no-trust, B8) × 3 datasets (`gpqa_main`, `mmlu_pro`, `hle`) × 2 seeds = **24 runs**, 8,000 debates. SciClaimBench is **not** in Core v1.0.
 > - **Full default:** 32 rows with a gold-evidence oracle on SciClaimBench; 36 rows is the gold-answer alternate. WP-18 freezes it, and Full is blocked until `sciclaim_180` has a loader entry and a frozen dataset.
-> - **Remaining programme:** 23,798 debates = 133.18 GPU-h = **$199.77** GPU + **$2.56** setup = **$209.26**, inside the **$220** remaining-spend cap with **$20** headroom. Price table: `08_COMPUTE_COST.md`.
+> - **Remaining programme:** 23,798 debates = 139.13 GPU-h all-in = **$209.25**; committed **$219.25** ($10 headroom under the $220 planning cap, inside the **$300** project hard stop). Price table: `08_COMPUTE_COST.md` and `experiments/README.md`.
 > - The **verification ceiling** is a derived hypothesis, not a proved theorem. **BrokenMath/BrokenArXiv are appendix-only** (proof-only splits, 0% answer-type retention); Core v1.0 uses **GPQA-Main + MMLU-Pro STEM + HLE**, with **SciClaimBench 180** joining at the v1.2 freeze.
 
 ## 1. The project in one paragraph
 
 Three heterogeneous LLM agents answer a hard scientific question, debate for up to three rounds, and revise. Each answer is split into claims; each claim is checked against retrieved scientific evidence (PubMed, arXiv, Semantic Scholar). Each agent has a bounded trust weight that rises when its claims are supported and falls when they are contradicted. The final answer is a trust-weighted vote, not a majority vote. The target failure is **sycophantic collapse**: a correct minority abandons its answer under pressure from a confident wrong majority. Evaluation uses a **fabricated-consensus injection** plus accuracy / CMR / trust AUROC / calibration.
 
-**Current reality (24 Nov 2026):** the instrument is wired and the serving path is measured. The verifier is not yet human-audited, the FP8 precision replication has not run, and no efficacy result exists. The 18 GB university slice is available for free test-only validation.
+**Current reality (26 Dec 2026):** the instrument is wired, the serving path is measured, and the benchmark annotation is complete. The verifier annotation is scored with an accuracy finding (balanced accuracy 0.4107 < 0.75, so a swap and re-audit are required before a trust-arm claim); the FP8 precision replication has not run; and no efficacy result exists. The 18 GB university slice is available for free test-only validation.
 
 ## 2. Stage names and current scope
 
@@ -35,7 +35,7 @@ Use `docs/GLOSSARY.md` everywhere. The current names are **Core run** and **Full
 | **Full run (G4/G5)** | 32 rows with a gold-evidence oracle on SciClaimBench (default) or 36 rows with gold-answer trust (alternate). Frozen by WP-18. |
 | **Law-testing (N9)** | q/ρ sweeps, granularity, shared-error floor, robustness. Outside the remaining programme; separate approval. |
 
-**Caps:** the remaining-programme cap is **$220** ($10 headroom); the preregistered programme hard stop is **$300** (project total). The 96 GB on-demand RTX PRO 6000 at **$1.50/GPU-h all-in** (8 concurrent rows, CUDA graphs) is the measured serving path; the 80 GB A100 at $0.136/GPU-h and the FP8 $0.336/GPU-h are retired planning rates. Dev (A6000) is retired; only `fourbit` and `final` phases exist. **SciClaimBench ladder:** 24 calibration → 180 v1.2 floor → 300 Full target → 600 stretch → 800 no-go.
+**Caps:** the planning cap is **$220** ($10 headroom on the committed $219.25); the project hard stop is **$300** (total, ~$53 spent; remaining estimated **$209.25**, needs **$230** new credit). The 96 GB on-demand RTX PRO 6000 at **$1.50/GPU-h all-in** (8 concurrent rows, CUDA graphs) is the measured serving path; the 80 GB A100 at $0.136/GPU-h and the FP8 $0.336/GPU-h are retired planning rates. Dev (A6000) is retired; only `fourbit` and `final` phases exist. **SciClaimBench ladder:** 24 calibration (complete; 180 freeze not started because `H_attempt` is unmeasured) → 180 v1.2 floor → 300 Full target → 600 stretch → 800 no-go.
 
 ## 3. What is actually strong
 

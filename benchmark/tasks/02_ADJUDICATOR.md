@@ -2,6 +2,14 @@
 
 ## What you are doing
 
+> **Status: 🟢 complete.** Rakib's SciClaimBench book is filed at
+> `private/calibration/sheets/adjudication_sci_RK.csv` (216 rows; agreement 188/216, 11 defects,
+> 0 unresolved) and Limu's verifier book at `private/verifier/sheets/adjudication_ver_LM.csv`
+> (180 rows; agreement 158/180, 15 defects, 1 unresolved `vf-109`; `vf-056` corrected to
+> `contradicted`). The six Yousuf-flagged item problems are resolved in
+> [`RESOLUTION.md`](../private/verification/yousuf/RESOLUTION.md); the calibration batch stays frozen
+> as adjudicated. Gate result: [`README.md`](../README.md) §6.
+
 Two raters labelled the same rows, alone. Where they agree, the label stands. Where they disagree, you
 decide from the passages and write a one-line reason. Later you review every adjudicated row that you did
 not label yourself and flag the wrong ones. You never see the gold answer, so the reference set stays
@@ -49,8 +57,7 @@ belong to the rater round and were exported empty on purpose.
 > [`rater2_ver_SA.csv`](../private/verifier/sheets/rater2_ver_SA.csv). Prottoy (rater 1):
 > [`rater1_sci_PR.csv`](../private/calibration/sheets/rater1_sci_PR.csv) and
 > [`rater1_ver_PR.csv`](../private/verifier/sheets/rater1_ver_PR.csv) (one empty-passage row corrected
-> to `unverifiable`). Both books can start. Atik is still resolving six flagged item problems, so do
-> not treat a row as frozen until he says the item set is final.
+> to `unverifiable`). Both books are filed and were scored on 26 Dec 2026.
 
 1. **Both rater sheets are in.** Salman's and Prottoy's four sheets are filed here; work from the copies
    Atik gives you. Do not ask the raters about individual rows.
@@ -75,8 +82,12 @@ belong to the rater round and were exported empty on purpose.
    Atik. He runs the score last; you never score your own adjudication.
 
 Time: Rakib about 8–11 h (216 book plus verifier defect cross-check); Limu about 5–7 h (180 book plus
-calibration defect cross-check). Both rater sheets arrived by 21 Dec 2026, so the 16 Dec due date slipped;
-start now, and wait for Atik's all-clear on the six item problems before treating any row as final.
+calibration defect cross-check). Both rater sheets arrived by 21 Dec 2026 and both adjudication books
+were filed 26 Dec 2026: SciClaimBench 188/216 agreement, 11 defects, 0 unresolved; verifier 158/180
+agreement, 15 defects, 1 unresolved (`vf-109`; `vf-056` corrected to `contradicted`). No per-item
+effort logs were collected. The six item problems are resolved in
+[`RESOLUTION.md`](../private/verification/yousuf/RESOLUTION.md); the calibration batch stays frozen as
+adjudicated. Scored result: [`README.md`](../README.md) §6.
 
 ## Never
 
@@ -89,11 +100,11 @@ start now, and wait for Atik's all-clear on the six item problems before treatin
 
 ## Done when
 
-- [ ] Both rater labels copied verbatim into every row, `agreement` set on every row.
-- [ ] Every disagreement has a final label and a one-line reason naming the passage.
-- [ ] Unresolved rows listed and counted (≤ 5%).
-- [ ] `defect_flag` and `defect_type` set on all 216 rows; counts posted.
-- [ ] Both files plus the effort log sent to Atik.
+- [x] Both rater labels copied verbatim into every row, `agreement` set on every row.
+- [x] Every disagreement has a final label and a one-line reason naming the passage.
+- [x] Unresolved rows listed and counted (0/216 = 0%; verifier 1/180 = 0.56%, `vf-109`).
+- [x] `defect_flag` and `defect_type` set on all 216 rows; counts posted (11/216 = 5.09%).
+- [ ] Both files plus the effort log sent to Atik — files sent; no effort log was collected (`h_attempt` unmeasured).
 
 ## Ask
 

@@ -9,20 +9,22 @@ replaces the 180 when effort or defects fail. The 600 and 800 rungs are not buil
 
 | Size | Split | Your part in it |
 | ---: | --- | --- |
-| 24 | 8 / 8 / 8 | this is the only batch that moves today: 216 claim rows, 180 verifier pairs, 24 drafts |
+| 24 | 8 / 8 / 8 | the calibration batch that was scored: 216 claim rows, 180 verifier pairs, 24 drafts |
 | 180 | 60 / 60 / 60 | starts only if the 24 passes κ, defect, effort and unresolved |
 | 300 | 100 / 100 / 100 | starts only if the 180 freezes clean |
 
 ## Your pack
 
-| Pack | Who | Due |
+| Pack | Who | Due / status |
 | --- | --- | --- |
-| [01_RATER.md](01_RATER.md) | Prottoy (rater 1), Salman (rater 2) — 216 + 180 rows each 🟢 | Fri 11 Dec 2026 |
-| [03_AUTHOR.md](03_AUTHOR.md) | Yousuf — verify the 24 drafts, 12–16 h 🟢 | Fri 4 Dec 2026 |
-| [02_ADJUDICATOR.md](02_ADJUDICATOR.md) | Rakib + Limu — disagreements and defect review | after Atik's all-clear |
-| [04_AGENT_PILOT.md](04_AGENT_PILOT.md) | Atik — sheets, validator, score, last | after adjudication |
+| [01_RATER.md](01_RATER.md) | Prottoy (rater 1), Salman (rater 2) — 216 + 180 rows each 🟢 | 🟢 Complete (Salman 14 Dec; Prottoy 17/21 Dec 2026) |
+| [03_AUTHOR.md](03_AUTHOR.md) | Yousuf — verify the 24 drafts, 12–16 h 🟢 | 🟢 Complete (18 Dec 2026) |
+| [02_ADJUDICATOR.md](02_ADJUDICATOR.md) | Rakib + Limu — disagreements and defect review — both books filed 26 Dec 2026 🟢 | 🟢 Complete (26 Dec 2026) |
+| [04_AGENT_PILOT.md](04_AGENT_PILOT.md) | Atik — sheets, validator, score, last — calibration scored 26 Dec 2026, exit 0 🟢 | 🟢 Complete (26 Dec 2026) |
 
-Legend: 🟢 complete · ⏳ pending. 🟢 Salman (rater 2), Prottoy (rater 1) and Yousuf (verifier) are complete; adjudicators are next.
+Legend: 🟢 complete · ⏳ pending. All five roles are complete: both raters, Yousuf (verifier), Rakib + Limu (adjudicators), and Atik (benchmark owner). The 180 freeze and 300 target are not started.
+
+Calibration result (26 Dec 2026): κ 0.7868, defect rate 0.0509, unresolved rate 0.0, `h_attempt` unmeasured (no effort logs; Salman reported ~10 h total), exit 0. Separate verifier audit: inter-rater κ 0.8204, balanced accuracy 0.4107 vs 0.75 target (not met, exit 2, recorded as a finding). Details: [`README.md`](../README.md) §6.
 
 Four weeks total, 25 Nov – 22 Dec 2026, no fifth week. The week-by-week table is in
 [`MEMBER_GUIDE.md`](../MEMBER_GUIDE.md) §7.

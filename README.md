@@ -38,16 +38,16 @@ The framework runs three heterogeneous agents for three rounds. Each response is
 
 ## Current status
 
-Snapshot: **11 November 2026**.
+Snapshot: **26 December 2026**.
 
 | Area | State |
 | --- | --- |
-| P0 engineering | Released: **13/13** gate checks, **615** tests, Gate 0 completed **10/10** vanilla debates with **90/90** non-empty positions |
-| Core matrix | 24-row config ready (`B3`, `B4-matched`, `B8-no-trust`, `B8` × 3 datasets × 2 seeds); **not run** |
+| P0 engineering | Released: **13/13** gate checks, **615** tests at P0 release (**663** current), Gate 0 completed **10/10** vanilla debates with **90/90** non-empty positions |
+| Core matrix | 24-row config ready (`B3`, `B4-matched`, `B8-no-trust`, `B8` × 3 datasets × 2 seeds); **2/24 rows complete** (`core3`, 21 Nov 2026, feasibility/timing only); remaining 22 rows not run |
 | Full matrix | 32-row gold-evidence default / 36-row gold-answer alternate, with placebo and oracle controls; **not run** |
-| FP8 precision | 3-row GPQA replication configured; the 96 GB hardware smoke has **not run** |
-| Verifier audit | 180 SciFact pairs prepared; human labels pending |
-| SciClaimBench calibration | 24 items pending authoring and adjudication |
+| FP8 precision | 3-row GPQA replication configured; 96 GB serving smoke **passed 20 Nov 2026**; precision replication **not run** |
+| Verifier audit | 180 SciFact pairs; filed rater sheets and Limu's adjudication book scored 26 Dec 2026: inter-rater κ 0.8204 (≥ 0.60 pass), balanced accuracy 0.4107 (target 0.75, not met — finding, separate gate) |
+| SciClaimBench calibration | 24 items; filed rater sheets and Rakib's adjudication book scored 26 Dec 2026: κ 0.7868, defect 0.0509, unresolved 0.0, score exit 0; `h_attempt` unmeasured (no effort logs); six Yousuf-flagged fixes applied to freeze/full copies (`benchmark/private/verification/yousuf/RESOLUTION.md`); 180 freeze not started |
 | Pre-registration | v1.3 draft; team sign-off pending |
 | Manuscripts | 70-page report and 19-page journal; 0 errors and 0 undefined citations |
 

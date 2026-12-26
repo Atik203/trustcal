@@ -1,6 +1,6 @@
 # Team Update Checklist — FYDP
 
-**Date:** 20 November 2026 (N1a smoke + 25+25 Core-prefix update)
+**Date:** 26 December 2026 (benchmark annotation completion update; earlier base 20 November 2026)
 **Purpose:** one page the whole team can read: where we are, what changed, what happens next, what it costs, and what not to do.
 
 **Full execution plan:** `roadmap.md`. **Current code status:** `trustcal/IMPLEMENTATION_STATUS.md`. **Stage names:** `docs/GLOSSARY.md`.
@@ -59,7 +59,7 @@ The manuscript is now honest and internally consistent, but it is **not a result
 | 5 | ECR invalid | 🟡 deprecated; accuracy/CMR primary, trust AUROC/Brier secondary |
 | 6 | Trust floor broken | ✅ logit accumulation → softmax → simplex projection; 10k bounds draws |
 | 7 | Final trust lagged positions | ✅ trust computed from final positions; `trust_for_positions` recorded |
-| 8 | Verifier was word overlap | 🟡 verifier interface implemented; lexical default; human audit pending |
+| 8 | Verifier was word overlap | 🟡 verifier interface implemented; lexical default; human audit complete 26 Dec 2026 (κ 0.8204 passes; balanced accuracy 0.4107 < 0.75 — finding, swap to NLI/LLM judge and re-audit) |
 | 9 | B8 vs B4 confounded | ✅ B8-no-trust is the primary matched control; B4-matched uses same partition |
 | 10 | Baselines approximate | 🟡 B9/B10 still labeled approximations; do not claim “+X% over iMAD” |
 | 11 | Datasets did not fit the method | ✅ BrokenMath/BrokenArXiv appendix-only; GPQA + MMLU-Pro + SciClaimBench primary |
@@ -73,8 +73,8 @@ The manuscript is now honest and internally consistent, but it is **not a result
 
 | When | Work | Gate / output |
 |---|---|---|
-| **Nov 2026** | N1a 4-bit smoke (PASS 20 Nov); 25+25 Core-prefix gate (COMPLETE 20 Nov, feasibility/timing); FP8 smoke (PASS 20 Nov, serving only); WP-18 placebo/oracle; 24-item calibration; verifier audit start | smoke PASS; prefix timings; 6-arm support; calibration report |
-| **Dec 2026** | Pilot run 100–150 questions; injection κ | **G2** |
+| **Nov 2026** | N1a 4-bit smoke (PASS 20 Nov); 25+25 Core-prefix gate (COMPLETE 20 Nov, feasibility/timing); FP8 smoke (PASS 20 Nov, serving only); WP-18 placebo/oracle | smoke PASS; prefix timings; 6-arm support |
+| **Dec 2026** | Benchmark annotation **COMPLETE 26 Dec 2026**: rater sheets, adjudication books, Yousuf checklists, six item problems resolved; calibration scored exit 0 on supplied gates (κ 0.7868, defect 0.0509, unresolved 0.0; `H_attempt` unmeasured). Verifier audit annotation complete (κ 0.8204; balanced accuracy 0.4107 < 0.75, finding). Pilot + eligibility remain open | calibration report; verifier re-audit after swap; **G2** pilot |
 | **Jan 2027** | Core run: 4 arms, GPQA 400 + MMLU-Pro 400 + HLE 200, 2 seeds; 1,280 GPU-h gate cap (~46 GPU-h at the measured 172.7 debates/h); SciClaimBench-180 freeze (v1.2) | **G3** |
 | **Feb 2027** | Full run: 6 arms; 300 benchmark; human eval start | **G4/G5** |
 | **Mar 2027** | Human eval 150–200; SDT; expert ceiling | analysis freeze |
@@ -91,7 +91,7 @@ The manuscript is now honest and internally consistent, but it is **not a result
 
 | Size | Role | Annotation | Decision |
 |---:|---|---:|---|
-| **24** | Calibration batch | ~1 week | Start now; if `H_attempt > 2.0` or defect >15%, cut to 120 |
+| **24** | Calibration batch | ~1 week | Scored 26 Dec 2026: κ 0.7868, defect 0.0509, unresolved 0.0 pass; `H_attempt` unmeasured. Frozen as scored; six flagged item problems resolved in `RESOLUTION.md` |
 | **180** | SciClaimBench v1.2 freeze (not in the v1.0 Core matrix) | ~410 h | Freeze January 2027 |
 | **300** | Full-run benchmark target | ~684 h | Target February 2027 |
 | **600** | Stretch | ~1,368 h | Only with 2–3 dedicated annotators |

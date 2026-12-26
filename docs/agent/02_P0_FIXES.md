@@ -2,7 +2,7 @@
 
 > **Historical P0 fix list.** Completed at **13/13 gate checks, 514 tests**, released at tag `p0-release` (`7f2c11f`); current HEAD `main` = `dev` = `2ae56a3`. For current state and next actions, see `roadmap.md` and `01_CURRENT_STATE.md`.
 >
-> **Deferred human checks:** the P0-6 human verifier audit is now **N4** and remains pending (lexical verifier **0.58** balanced accuracy on the synthetic audit; target ≥0.75, κ ≥0.60). The P0-9 manipulation κ and the pilot are **G2** work. These were not P0-release gate failures; they are post-P0 validation.
+> **Deferred human checks:** the P0-6 human verifier audit became **N4** and its annotation is complete (26 Dec 2026): inter-rater κ 0.8204 passes, lexical verifier balanced accuracy 0.4107 is below the 0.75 target (exit 2) — a finding; swap to NLI/LLM judge and re-audit. The P0-9 manipulation κ and the pilot are **G2** work. These were not P0-release gate failures; they are post-P0 validation.
 >
 > Branch names below are historical. The retired long-lived feature branch is now `dev`; the temporary P0 integration branch was merged and deleted; the current slice model is `next/<slice>` from `dev`.
 
@@ -377,7 +377,7 @@ The engineering gate passed. The two human-validation items below were explicitl
 - [x] P0-3 mock B8+injection produces all required fields.
 - [x] P0-4 metrics have unit tests and appear in `summary.json`.
 - [x] P0-5 trust tests pass for N=1,3,5 and neutral evidence.
-- [x] P0-6 verifier interface + audit harness landed. **Human audit ≥0.75 is N4, pending** (synthetic audit 0.58).
+- [x] P0-6 verifier interface + audit harness landed. **Human audit annotation complete 26 Dec 2026 (N4): κ 0.8204 passes; balanced accuracy 0.4107 < 0.75 — finding, re-audit after verifier swap** (synthetic audit 0.58).
 - [x] P0-7 B8 vs B8-no-trust differs only in trust (landed as the historical WP-13 prompt split).
 - [x] P0-8 all revisions pinned; eligible n reported.
 - [x] P0-9 injection is one-shot with a neutral control. **Human manipulation κ ≥0.75 is G2, pending.**

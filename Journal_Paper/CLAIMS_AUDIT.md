@@ -7,6 +7,8 @@
 **Companion files:** `Papev_Summer26_6/STATUS.md`, `Papev_Summer26_6/cas-refs.bib`
 
 > **Historical record (audit of the manuscript at `f777852`).** The release base at the time of this audit was `main` = `dev` = `2ae56a3` (P0 release `7f2c11f`); the P0 gate is 13/13; 514 tests at the P0 release and 523 in the suite then. The manuscript now records the optional appendix-only B7 ceiling: three GPT-6 Luna samples per question, mean single-call accuracy with a confidence interval, and a three-sample majority. The old-to-new table below is retained as the historical audit of the pre-release text; only rows that state a current status are updated, and those updates are marked in the row text.
+>
+> **Later status note (26 Dec 2026):** the annotation items listed as "not yet" below are now complete — SciClaimBench 24-item calibration annotation and adjudication were scored 26 Dec 2026 (κ 0.7868, defect 0.0509, unresolved 0.0, exit 0 on supplied gates; `H_attempt` unmeasured), and verifier audit annotation is complete (κ 0.8204; lexical balanced accuracy 0.4107 < 0.75, exit 2, finding). The remaining Core rows, Full, FP8 precision replication and the 180 freeze are still pending. This file remains the historical audit of the 9 Nov 2026 manuscript.
 
 ## Mode and authorship rung
 
